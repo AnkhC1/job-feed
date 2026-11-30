@@ -56,22 +56,6 @@
     "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
   },
   {
-    "title": "RF Test Engineer I, Testbeds & EGSE",
-    "location": "San Jose, CA",
-    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5266382007",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "title",
-    "years_required": 2,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Muon Space",
-    "source": "Greenhouse",
-    "posted": "2026-10-15",
-    "snippet": "About the role Muon seeks an early-career RF Hardware Test Engineer to join our Testbeds & EGSE team \u2014 the group that builds the Hardware-In-The-Loop (HITL) testbeds behind every Muon mission and the electrical ground support equipment (EGSE) used to interface with our satellites during assembly, integration, and test. You'll help build and design this infrastructure alongside the team's senior engineers: assembling and bringing up testbeds for each mission, and contributing to the design of our next generation of EGSE. This team sits at the crossroads of disciplines, and so can you: engineers"
-  },
-  {
     "title": "New Grad 2027 - Mission Reliability Engineer I",
     "location": "Long Beach, California, United States",
     "url": "https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002",
@@ -308,22 +292,6 @@
     "source": "Greenhouse",
     "posted": "2026-10-19",
     "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
-  },
-  {
-    "title": "Integration & Test Engineer I",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8015847003",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "title",
-    "years_required": 4,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Rocket Lab",
-    "source": "Greenhouse",
-    "posted": "2026-10-14",
-    "snippet": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. SPACE SYSTEMS At Rocket Lab, we\u2019re not just launching rockets \u2014 we're building the future of space. Our Space Systems team builds everything from complete spacecraft, precision payloads to the components and subsystems that allow them to thrive in space, like solar "
   },
   {
     "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
@@ -642,38 +610,6 @@
     "snippet": "FieldAI\u2019s Irvine team is where embodied AI meets real robots, real sensors, and real field deployments. Based in the heart of Southern California\u2019s robotics ecosystem, we build risk-aware, reliable, field-ready AI systems that solve the hardest problems in robotics and unlock the full potential of embodied intelligence. If you want your work to ship, get tested on hardware, and improve through real deployments, Irvine is the place. We go beyond typical data-driven approaches or pure transformer-only architectures, combining rigorous engineering with learning systems proven in globally deployed"
   },
   {
-    "title": "Propulsion Technician (Raptor) - 2nd Shift ",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8893666002?gh_jid=8893666002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "body",
-    "years_required": 1,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-10-15",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. PROPULSION TECHNICIAN (RAPTOR) - 2nd Shift Candidates should possess a combination of solid mechanical knowledge, hands-on experience and the willingness and ability to learn. The propulsion technician is responsible for assembly and testing of rocket hardware and associated sub-assemblies. This is a dynamic position "
-  },
-  {
-    "title": "Avionics Test Technician (Space Simulation Test Lab) - 2nd Shift",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8889105002?gh_jid=8889105002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "body",
-    "years_required": 2,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-10-14",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. AVIONICS TEST TECHNICIAN (SPACE SIMULATION TEST LAB) - 2ND SHIFT RESPONSIBILITIES: Perform acceptance (ATP) and qualification (QTP) testing of flight hardware and document results in a clear, precise, and complete manner Program and operate environmental test chambers and/or vibration shakers Use basic and advanced el"
-  },
-  {
     "title": "Software Engineer, Starlink Network",
     "location": "Redmond, WA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002",
@@ -829,22 +765,6 @@
     "company": "Formlabs",
     "source": "Greenhouse",
     "posted": "2026-11-19",
-    "snippet": "Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we\u2019re helping everyone design, prototype, and manufacture faster than ever before. We\u2019re a team of hands-on builders, engineers, and innovators reinventing how the world makes physical things. If you\u2019re ready to shape the future of fabri"
-  },
-  {
-    "title": "Hardware Systems Integration Intern (Summer 2027)",
-    "location": "Somerville, MA",
-    "url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-    "pay": "",
-    "metro": "Boston",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Summer 2027"
-    ],
-    "company": "Formlabs",
-    "source": "Greenhouse",
-    "posted": "2026-10-14",
     "snippet": "Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we\u2019re helping everyone design, prototype, and manufacture faster than ever before. We\u2019re a team of hands-on builders, engineers, and innovators reinventing how the world makes physical things. If you\u2019re ready to shape the future of fabri"
   },
   {
@@ -1235,71 +1155,6 @@
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
   },
   {
-    "title": "Embedded Software Engineering Intern [Winter 2027]",
-    "location": "San Jose, CA",
-    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Winter 2027"
-    ],
-    "company": "Figure",
-    "source": "Greenhouse",
-    "posted": "2026-10-14",
-    "snippet": "Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence. Its robots are engineered to perform a variety of tasks in the home and commercial markets. Figure is headquartered in San Jose, CA. We are looking for an Embedded Software Engineering Intern to join our Platform team. In summary, you will help build and improve the core software infrastructure that keeps our robot fleet running, with a focus on over-the-air (OTA) and firmware update systems that deliver software reliably and "
-  },
-  {
-    "title": "Manufacturing Software Engineer Intern - Winter 2027",
-    "location": "San Mateo, California, United States",
-    "url": "https://jobs.ashbyhq.com/skydio/ffc665c1-2aa6-4c2f-b04b-93a6fb7b5feb",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Winter 2027"
-    ],
-    "company": "Skydio",
-    "source": "Ashby",
-    "posted": "2026-10-14",
-    "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
-  },
-  {
-    "title": "Spacecraft Test Engineering Intern (Summer 2027)",
-    "location": "San Jose, CA",
-    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Summer 2027",
-      "ITAR/US-person"
-    ],
-    "company": "Muon Space",
-    "source": "Greenhouse",
-    "posted": "2026-10-13",
-    "snippet": "About the role Summer internships will range between the months of May and September depending on university schedules. Internship is full-time and on-site in San Jose, California. The Assembly, Integration and Test (AIT) team at Muon is responsible for validation of spacecraft hardware through unit acceptance testing as well as spacecraft level integration testing. As a Test Engineering Intern, you will support the design, setup, and execution of tests for spacecraft subsystems. You will collaborate with engineers and technicians to develop test procedures, analyze data, and help ensure our s"
-  },
-  {
-    "title": "Software Engineer Intern - Summer 2027",
-    "location": "San Mateo, California, United States",
-    "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Summer 2027"
-    ],
-    "company": "Skydio",
-    "source": "Ashby",
-    "posted": "2026-10-13",
-    "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
-  },
-  {
     "title": "Site Reliability Internship - Summer 2027",
     "location": "El Segundo, California, United States",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
@@ -1317,36 +1172,52 @@
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
-    "title": "Robotics Research, Robot Learning & Manipulation Intern (Spring, Summer, & Fall 2027)",
-    "location": "Irvine, CA",
-    "url": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e",
+    "title": "Field Engineer, Strategic-Enterprise",
+    "location": "New York City, NY",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8961522002?gh_jid=8961522002",
     "pay": "",
-    "metro": "LA",
-    "level_signal": "intern",
+    "metro": "NYC",
+    "level_signal": "none",
     "years_required": null,
     "flags": [
-      "term: Fall 2027"
+      "ITAR/US-person"
     ],
-    "company": "Field AI",
-    "source": "Lever",
-    "posted": "2026-10-13",
-    "snippet": "FieldAI\u2019s Irvine team is where embodied AI meets real robots, real sensors, and real field deployments. Based in the heart of Southern California\u2019s robotics ecosystem, we build risk-aware, reliable, field-ready AI systems that solve the hardest problems in robotics and unlock the full potential of embodied intelligence. If you want your work to ship, get tested on hardware, and improve through real deployments, Irvine is the place. We go beyond typical data-driven approaches or pure transformer-only architectures, combining rigorous engineering with learning systems proven in globally deployed"
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
   },
   {
-    "title": "Robotics Research, Embodied AI Intern (Spring & Summer 2027)",
-    "location": "Irvine, CA",
-    "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704",
+    "title": "Field Engineer",
+    "location": "New York City, NY",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8950839002?gh_jid=8950839002",
     "pay": "",
-    "metro": "LA",
-    "level_signal": "intern",
+    "metro": "NYC",
+    "level_signal": "none",
     "years_required": null,
     "flags": [
-      "term: Summer 2027"
+      "ITAR/US-person"
     ],
-    "company": "Field AI",
-    "source": "Lever",
-    "posted": "2026-10-13",
-    "snippet": "FieldAI\u2019s Irvine team is where embodied AI meets real robots, real sensors, and real field deployments. Based in the heart of Southern California\u2019s robotics ecosystem, we build risk-aware, reliable, field-ready AI systems that solve the hardest problems in robotics and unlock the full potential of embodied intelligence. If you want your work to ship, get tested on hardware, and improve through real deployments, Irvine is the place. We go beyond typical data-driven approaches or pure transformer-only architectures, combining rigorous engineering with learning systems proven in globally deployed"
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
+  },
+  {
+    "title": "Field Engineer, Geo-Enterprise",
+    "location": "New York City, NY",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8961512002?gh_jid=8961512002",
+    "pay": "",
+    "metro": "NYC",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
   },
   {
     "title": "Robotics Field Service Technician",
@@ -1361,20 +1232,6 @@
     "source": "Greenhouse",
     "posted": "2026-10-30",
     "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
-  },
-  {
-    "title": "Software Engineer, Fleet Platform",
-    "location": "New York, NY",
-    "url": "https://jobs.ashbyhq.com/bedrock-robotics/cbcf15d7-6f14-4270-b726-3bfa90242fc5",
-    "pay": "",
-    "metro": "NYC",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Bedrock Robotics",
-    "source": "Ashby",
-    "posted": "2026-10-15",
-    "snippet": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our "
   },
   {
     "title": "Electrical Engineer",
@@ -1422,7 +1279,7 @@
     "title": "Manufacturing Test Engineer",
     "location": "Charlestown, MA",
     "url": "https://jobs.lever.co/picklerobot/ce714e73-4cce-42df-9f1d-137e3d52cf45",
-    "pay": "$119,800-$121,214",
+    "pay": "$116,500-$121,214",
     "metro": "Boston",
     "level_signal": "none",
     "years_required": null,
@@ -1473,6 +1330,70 @@
     "source": "Greenhouse",
     "posted": "2026-10-22",
     "snippet": "About Formlabs: Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we\u2019re helping everyone design, prototype, and manufacture faster than ever before. We\u2019re a team of hands-on builders, engineers, and innovators reinventing how the world makes physical things. If you\u2019re ready to shape the"
+  },
+  {
+    "title": "Field Engineer, Strategic-Enterprise",
+    "location": "San Francisco, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8961520002?gh_jid=8961520002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
+  },
+  {
+    "title": "Site Reliability Engineer, Observability (Starlink)",
+    "location": "Palo Alto, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SITE RELIABILITY ENGINEER, OBSERVABILITY (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users"
+  },
+  {
+    "title": "Field Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946116002?gh_jid=8946116002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
+  },
+  {
+    "title": "Field Engineer, Geo-Enterprise",
+    "location": "San Francisco, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8961510002?gh_jid=8961510002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
   },
   {
     "title": "Manufacturing Engineer, NPI",
@@ -1591,36 +1512,6 @@
     "source": "Ashby",
     "posted": "2026-11-23",
     "snippet": "Bedrock Robotics, Inc. seeks a Hardware Engineer in San Francisco, CA responsible for designing, manufacturing, and testing its autonomous hardware systems, including high performance computer systems, sensors, controllers, interfaces to machines, and testing equipment.\n\nThis position will work with autonomous hardware systems installed on standard heavy construction machinery\u2014excavators, bulldozers, and wheel loaders\u2014to allow that equipment to perform earthmoving work on construction sites autonomously. In this context, \u201cautonomous hardware systems\u201d are the physical electronic components inst"
-  },
-  {
-    "title": "Software Quality Simulation Specialist ",
-    "location": "Mountain View, CA",
-    "url": "https://job-boards.greenhouse.io/kodiak/jobs/4518079009",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Kodiak Robotics",
-    "source": "Greenhouse",
-    "posted": "2026-11-23",
-    "snippet": "Kodiak AI, Inc. (Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware. Today it operates in long-haul trucking, industrial trucking, and defense. In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service between Dallas and Houston by the end of 2026. Kodiak has partnered with many of the biggest names in freight, including "
-  },
-  {
-    "title": "Capacity Planning and Analytics Coordinator",
-    "location": "Sunnyvale",
-    "url": "https://jobs.ashbyhq.com/applied/c490ee87-d220-4971-be06-f75729d06099",
-    "pay": "$95K \u2013 $120K \u2022 Offers Equity",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Applied Intuition",
-    "source": "Ashby",
-    "posted": "2026-11-20",
-    "snippet": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applie"
   },
   {
     "title": "Vehicle Integration Engineer ",
@@ -2277,60 +2168,52 @@
     "snippet": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our "
   },
   {
-    "title": "Hardware Test Technician, Avionics",
-    "location": "South San Francisco, California, USA",
-    "url": "https://www.zipline.com/open-roles/8034778003?gh_jid=8034778003",
+    "title": "Site Reliability Engineer, Observability (Starlink)",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002",
     "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Zipline",
-    "source": "Greenhouse",
-    "posted": "2026-10-15",
-    "snippet": "About Zipline Zipline is the world\u2019s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world\u2019s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products. Our customers include the world\u2019"
-  },
-  {
-    "title": "Electrical Engineer, Avionics",
-    "location": "South San Francisco, California, USA",
-    "url": "https://www.zipline.com/open-roles/8034605003?gh_jid=8034605003",
-    "pay": "",
-    "metro": "SF Bay",
+    "metro": "LA",
     "level_signal": "none",
     "years_required": 1,
-    "flags": [],
-    "company": "Zipline",
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
     "source": "Greenhouse",
-    "posted": "2026-10-15",
-    "snippet": "About Zipline Zipline is the world\u2019s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world\u2019s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products. Our customers include the world\u2019"
+    "posted": "2026-11-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SITE RELIABILITY ENGINEER, OBSERVABILITY (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users"
   },
   {
-    "title": "Hardware Engineer - Test Development",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/a90cfd71-9434-4013-adf1-85111e5ce65f",
-    "pay": "$151,000-$182,000",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [],
-    "company": "Zoox",
-    "source": "Lever",
-    "posted": "2026-10-14",
-    "snippet": "Zoox is building a purpose-built, fully autonomous robotaxi, and every electronic control unit (ECU) on it has to be proven before it reaches a vehicle. The Autonomy Hardware Validation team in Robot Platform Verification & Validation runs the design validation (DV) and production validation (PV) testing that shows our ECUs meet their requirements across temperature, power, vibration, EMC and lifetime stress.\n\nAs a Hardware Engineer on our Test Development team, you will be the hands-on engineer who gets testing done in our Foster City labs. You will build test setups and automation, run tests"
-  },
-  {
-    "title": "Field Safety Engineer",
-    "location": "Mountain View, CA, USA",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8248373",
+    "title": "Test & Commissioning Technician",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/d90c06d2-1971-4bd0-b47f-686d52004ebb",
     "pay": "",
-    "metro": "SF Bay",
+    "metro": "LA",
     "level_signal": "none",
     "years_required": null,
-    "flags": [],
-    "company": "Waymo",
-    "source": "Greenhouse",
-    "posted": "2026-10-14",
-    "snippet": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver\u2014The World's Most Experienced Driver\u2122\u2014to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo\u2019s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously drivi"
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-11-28",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
+  },
+  {
+    "title": "Electromechanical Assembly Technician",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/b43ddaff-c82c-4236-b284-35785766dcb7",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-11-28",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
   },
   {
     "title": "Software Engineer, Flight Software (Starship)",
@@ -3231,32 +3114,36 @@
     "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
   },
   {
-    "title": "Supervisor, Integration Subassemblies, First Shift",
-    "location": "Long Beach, California, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8890365002?gh_jid=8890365002",
+    "title": "Site Reliability Engineer, Observability (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002",
     "pay": "",
-    "metro": "LA",
+    "metro": "Seattle",
     "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Relativity Space",
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
     "source": "Greenhouse",
-    "posted": "2026-10-15",
-    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
+    "posted": "2026-11-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SITE RELIABILITY ENGINEER, OBSERVABILITY (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users"
   },
   {
-    "title": "Robotics Release Engineer, System Validation",
-    "location": "Irvine, CA",
-    "url": "https://jobs.lever.co/field-ai/9e451b91-7633-4b86-bf64-38cd7bd6a8dc",
-    "pay": "$135,000-$170,000",
-    "metro": "LA",
+    "title": "Starlink Aviation Integration Technician - 2nd Shift",
+    "location": "Woodinville, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8964443002?gh_jid=8964443002",
+    "pay": "",
+    "metro": "Seattle",
     "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Field AI",
-    "source": "Lever",
-    "posted": "2026-10-13",
-    "snippet": "FieldAI\u2019s Irvine team is where embodied AI meets real robots, real sensors, and real field deployments. Based in the heart of Southern California\u2019s robotics ecosystem, we build risk-aware, reliable, field-ready AI systems that solve the hardest problems in robotics and unlock the full potential of embodied intelligence. If you want your work to ship, get tested on hardware, and improve through real deployments, Irvine is the place. We go beyond typical data-driven approaches or pure transformer-only architectures, combining rigorous engineering with learning systems proven in globally deployed"
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-27",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. STARLINK AVIATION INTEGRATION TECHNICIAN - 2nd Shift As an Integration Technician, you will be responsible for performing a wide range of tasks, including hardware assembly, testing, integration, and repair of Starlink Enterprise/Aviation products. The Starlink Aviation team is developing mobility solutions for aircra"
   },
   {
     "title": "Software Engineer, Low Latency Computing (Starlink)   ",
@@ -3927,21 +3814,5 @@
     "source": "Greenhouse",
     "posted": "2026-10-19",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. AUTOMATION & CONTROLS ENGINEER (STARLINK OPTICAL PAYLOADS) Starlink is the world\u2019s largest satellite constellation providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system \u2013 thousands of satellites, consumer receivers, and the software that brings it"
-  },
-  {
-    "title": "Manufacturing Engineer, Components Test",
-    "location": "Redmond, WA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8884017002?gh_jid=8884017002",
-    "pay": "",
-    "metro": "Seattle",
-    "level_signal": "none",
-    "years_required": 1,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-10-13",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER, COMPONENTS TEST At SpaceX, we are leveraging our experience in building rockets and spacecraft to deploy Starlink, the world's most advanced broadband internet system. Starlink is the world's largest satellite constellation, providing fast, reliable internet to millions of users worldwide. We a"
   }
 ]
