@@ -218,48 +218,18 @@
     "snippet": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. ENGINEERING Engineering is at the heart of Rocket Lab. Our engineering team has a proven track record of designing and developing world-class rockets and spacecraft that are changing the way we access and use space. You\u2019ll work alongside driven, talented engineers f"
   },
   {
-    "title": "Manufacturing Engineer I, Machining",
-    "location": "Long Beach, California, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8924163002?gh_jid=8924163002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "title",
-    "years_required": 1,
-    "flags": [],
-    "company": "Relativity Space",
-    "source": "Greenhouse",
-    "posted": "2026-10-30",
-    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
-  },
-  {
-    "title": "Systems Engineer I",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8054797003",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "title",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Rocket Lab",
-    "source": "Greenhouse",
-    "posted": "2026-10-28",
-    "snippet": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. SPACE SYSTEMS At Rocket Lab, we\u2019re not just launching rockets \u2014 we're building the future of space. Our Space Systems team builds everything from complete spacecraft, precision payloads to the components and subsystems that allow them to thrive in space, like solar "
-  },
-  {
-    "title": "GNC Performance Engineer I",
-    "location": "Long Beach, California, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8920809002?gh_jid=8920809002",
-    "pay": "",
-    "metro": "LA",
+    "title": "Mechanical Engineer, Early Career",
+    "location": "Everett, WA",
+    "url": "https://jobs.ashbyhq.com/helion/58e10b48-8a10-4b02-8f06-530100714a61",
+    "pay": "$105K \u2013 $138K",
+    "metro": "Seattle",
     "level_signal": "title",
     "years_required": null,
     "flags": [],
-    "company": "Relativity Space",
-    "source": "Greenhouse",
-    "posted": "2026-10-27",
-    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
+    "company": "Helion",
+    "source": "Ashby",
+    "posted": "2026-12-12",
+    "snippet": "About Helion\n\nWe are a fusion power company based in Everett, WA, with the mission to build the world's first fusion power plant, enabling a future with unlimited clean electricity. Our vision is a world with clean, reliable, and affordable energy for everyone.\n\nSince Helion's founding in 2013, we have raised $1.5 billion from long-time investors such as Sam Altman, Mithril, and Capricorn Investment Group as well as new investors including Thrive Capital, LightSpeed Venture Capital, SoftBank, and others to propel us forward. Our current prototype, Polaris, has reached record-breaking plasma te"
   },
   {
     "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
@@ -297,7 +267,7 @@
     "title": "Electronics Manufacturing Engineer ",
     "location": "Glen Cove, NY",
     "url": "https://jobs.ashbyhq.com/StandardBots/7ea413c0-82ad-48c2-a706-2fa8d6dba91a",
-    "pay": "$110K \u2013 $145K \u2022 Offers Equity",
+    "pay": "$150K \u2013 $200K \u2022 Offers Equity",
     "metro": "NYC",
     "level_signal": "body",
     "years_required": null,
@@ -452,6 +422,22 @@
     "source": "Ashby",
     "posted": "2026-11-17",
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
+  },
+  {
+    "title": "Avionics Engineer (Manufacturing & Test)",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8982307002?gh_jid=8982307002",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "body",
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-14",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. AVIONICS ENGINEER (MANUFACTURING & TEST) The Avionics Manufacturing & Test Engineering team is a highly interdisciplinary organization critical to launching Falcon and Dragon at high rates and developing emerging vehicles such as the US Deorbit Vehicle (USDV) and Starfall. In this role you will own the full manufactur"
   },
   {
     "title": "Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles",
@@ -610,6 +596,22 @@
     "source": "Greenhouse",
     "posted": "2026-11-12",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER, MACHINING (STARSHIP) As an engineer at SpaceX, you will have the opportunity to utilize your knowledge, experience, and creativity to develop novel solutions at the cutting edge of space technology. You will work on hardware that will deliver satellites into earth orbit, ferry humans to and fro"
+  },
+  {
+    "title": "Antenna Test Lab Specialist, Satellites (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8977610002?gh_jid=8977610002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "body",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-14",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. ANTENNA TEST LAB SPECIALIST, SATELLITES (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users "
   },
   {
     "title": "Quality Systems Engineer ",
@@ -772,6 +774,36 @@
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products: Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, includin"
   },
   {
+    "title": "Systems Integration Engineer Intern",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [],
+    "company": "Figure",
+    "source": "Greenhouse",
+    "posted": "2026-12-14",
+    "snippet": "Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence. Its robots are engineered to perform a variety of tasks in the home and commercial markets. Figure is headquartered in San Jose, CA. We\u2019re seeking a Systems Integration Engineer Intern to help bring up, integrate, and validate our humanoid robots. You will work at the intersection of hardware, firmware, and software, ensuring that individual subsystems come together into a reliable, functional robot. This is a hands-on enginee"
+  },
+  {
+    "title": "Wireless Software Engineer Intern - Summer 2027",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Summer 2027"
+    ],
+    "company": "Skydio",
+    "source": "Ashby",
+    "posted": "2026-12-14",
+    "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
+  },
+  {
     "title": "Intern, Space Operations - Collection Planning",
     "location": "San Francisco, CA",
     "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458225",
@@ -817,23 +849,6 @@
     "source": "Ashby",
     "posted": "2026-12-11",
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
-  },
-  {
-    "title": "Intern, Software Engineer - Enterprise AI",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Summer 2027",
-      "ITAR/US-person"
-    ],
-    "company": "Planet",
-    "source": "Greenhouse",
-    "posted": "2026-12-10",
-    "snippet": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world\u2019s toughest obstacles. As we contro"
   },
   {
     "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
@@ -1243,20 +1258,6 @@
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products: About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Mak"
   },
   {
-    "title": "3D Digital Manufacturing Technician",
-    "location": "Billerica, MA",
-    "url": "https://careers.formlabs.com/job/8395864/apply/?gh_jid=8395864",
-    "pay": "",
-    "metro": "Boston",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Formlabs",
-    "source": "Greenhouse",
-    "posted": "2026-11-17",
-    "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products: Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, includin"
-  },
-  {
     "title": "People Analytics and Systems Analyst",
     "location": "Somerville, MA",
     "url": "https://careers.formlabs.com/job/8384126/apply/?gh_jid=8384126",
@@ -1285,18 +1286,60 @@
     "snippet": "About Us\nAt Pickle Robot, we're on a mission to automate global supply chains with Physical AI. Our robots work alongside warehouse teams to unload trucks and containers \u2014 one of the toughest, most understaffed jobs in logistics \u2014 making the work safer, faster, and more efficient for the people doing it.\u00a0 Loading trucks comes next, followed by the Dill Autonomy Engine: generalized autonomy that will eventually orchestrate robots across entire logistics processes.\n\n\nWe\u2019re looking for a Manufacturing Test Engineer to join our Test Engineering team. You\u2019ll be hands-on in commissioning and FAT exe"
   },
   {
-    "title": "Mechanical Engineer (On-site)",
-    "location": "Boston, MA",
-    "url": "https://jobs.ashbyhq.com/StandardBots/35bc9140-1548-4780-bc69-8c90591ee070",
-    "pay": "$95K \u2013 $125K \u2022 Offers Equity",
-    "metro": "Boston",
+    "title": "Mechanical Engineer",
+    "location": "San Carlos, CA",
+    "url": "https://jobs.ashbyhq.com/1x/6da18018-3cce-4c5d-9892-d1c1b3b56374",
+    "pay": "$158,454 \u2013 $175,950 \u2022 Offers Equity",
+    "metro": "SF Bay",
     "level_signal": "none",
-    "years_required": 0,
+    "years_required": null,
     "flags": [],
-    "company": "Standard Bots",
+    "company": "1X",
     "source": "Ashby",
-    "posted": "2026-10-29",
-    "snippet": "ABOUT STANDARD BOTS\n\nAt Standard Bots, we're revolutionizing real-world automation by making robotic systems accessible to everyone. Our AI-powered platform enables robots to tackle unprecedented challenges through an intuitive instruction interface, bringing the power of software automation to physical spaces.\n\n\nWHAT YOU'LL DO\n\nWe're building Bolt, a mobile manipulation platform: an autonomous mobile base carrying our robot arms. We're hiring two Mechanical Engineers to join the Bolt team early in their careers and grow with the product. One will work on the upper body \u2014 the structures, mount"
+    "posted": "2026-12-14",
+    "snippet": "Job Description: Responsible for developing and validating new welding, potting, and end of line test processes before release to manufacturing. Lead the mechanical and thermal architecture and design of the charger system and connector interface. Test the mechanical and thermal design for charger and charger system. Provide mechanical design of battery packs and harnesses. Work on technical drawing and interface drawings for battery pack and harnesses. Test fixtures design and development manufacturing and end of line testing. Create work instruction and training documentation for the manufac"
+  },
+  {
+    "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
+    "location": "Sunnyvale",
+    "url": "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
+    "pay": "$152,797 \u2013 $195,100",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [],
+    "company": "Applied Intuition",
+    "source": "Ashby",
+    "posted": "2026-12-14",
+    "snippet": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applie"
+  },
+  {
+    "title": "Test Engineer ",
+    "location": "San Carlos, CA",
+    "url": "https://jobs.ashbyhq.com/1x/fe350cca-d648-4c64-a054-be804bcd1729",
+    "pay": "$126K \u2013 $155K \u2022 Offers Equity",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [],
+    "company": "1X",
+    "source": "Ashby",
+    "posted": "2026-12-14",
+    "snippet": "Role Name: Test Engineer\n\nDepartment: Test and Validation (Quality Engineering)\n\nLocation: San Carlos, CA\n\n\n\nAbout 1X\n\nWe\u2019re building humanoid robots that work in any space humans exist with the mission to create an abundance of labor. Simple, but it\u2019s not. \n\nTo do this right, we have to solve robotics, AI, software, hardware, manufacturing and operations at the same time, at scale, in a form factor that has to be safe. If you\u2019re inspired by this, you\u2019ll thrive here. We\u2019ve been at this since 2014 and we\u2019re at the point where the hard problems are behind us and the hard work is in front of us. "
+  },
+  {
+    "title": "Forward Deployed Engineer, Robotics Software ",
+    "location": "Redwood City, CA",
+    "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [],
+    "company": "Dyna Robotics",
+    "source": "Ashby",
+    "posted": "2026-12-12",
+    "snippet": "Dyna Robotics builds general-purpose robots powered by a proprietary embodied AI foundation model with top-in-industry generalization and real-world performance. Already deployed with customers across multiple industries, our robots do commercial-grade work in the physical world. Our team comes from Google DeepMind, Meta, and Cruise, and we're backed by CRV, First Round, and other leading investors.\n\n\n\nAs a Forward Deployed Engineer at Dyna Robotics, you'll help take our robots from first installation to reliable daily operation. You'll work closely with customers, operations, and engineering "
   },
   {
     "title": "Software Systems Engineer - Software Health and Complexity",
@@ -2295,74 +2338,20 @@
     "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
   },
   {
-    "title": "Mechanical Engineer - Customer Projects",
-    "location": "Berkeley, California",
-    "url": "https://jobs.lever.co/ambirobotics/3b1d169e-5302-488e-b187-095aa364e60f",
-    "pay": "$105,000-$135,000",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [],
-    "company": "Ambi Robotics",
-    "source": "Lever",
-    "posted": "2026-10-30",
-    "snippet": "We are a well-funded Series A startup on a mission to make e-commerce logistics more human-friendly and efficient with AI-powered robotics.\n\u00a0\nFounded by leading robotics researchers, we are growing our team of dynamic and compassionate tech enthusiasts to deploy human-centered robots at scale. Join us in helping people handle more throughout the supply chain!\n\u00a0\nWe are seeking a Mechanical Engineer - Customer Projects to help us design, build, and support scalable robotic systems that empower people to handle more. In this role you will work closely with the VP of Hardware.\n In this role you wi"
-  },
-  {
-    "title": "Firmware Engineer - Testing",
-    "location": "San Carlos, CA",
-    "url": "https://jobs.ashbyhq.com/1x/4cb3ef10-8755-4050-b5f1-309591626d1c",
-    "pay": "$150K \u2013 $190K \u2022 Offers Equity",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "1X",
-    "source": "Ashby",
-    "posted": "2026-10-30",
-    "snippet": "ABOUT 1X\n\nWe're building humanoid robots that work in home - doing the chores, handling the tasks, and giving people their time back. Simple, but it's not.\n\nTo do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you're inspired by this, you'll thrive here. We've been at this since 2014 and we're at the point where the hard problems are behind us and the hard work is in front of us.\n\nNEO is our flagship - a home robot designed to move, learn, and operate in the real world alongside rea"
-  },
-  {
-    "title": "Software Engineer, Production Test",
-    "location": "South San Francisco, California, USA",
-    "url": "https://www.zipline.com/open-roles/8040735003?gh_jid=8040735003",
+    "title": "Propulsion Technician (Falcon Valves)",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8978995002?gh_jid=8978995002",
     "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Zipline",
-    "source": "Greenhouse",
-    "posted": "2026-10-29",
-    "snippet": "About Zipline Zipline is the world\u2019s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world\u2019s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products. Our customers include the world\u2019"
-  },
-  {
-    "title": "Software Engineer- Maps Rendering",
-    "location": "Sunnyvale",
-    "url": "https://jobs.ashbyhq.com/applied/88cd29c0-a142-4f7a-b9ea-be557bac9624",
-    "pay": "$175K \u2013 $230K \u2022 Offers Equity",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [],
-    "company": "Applied Intuition",
-    "source": "Ashby",
-    "posted": "2026-10-29",
-    "snippet": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applie"
-  },
-  {
-    "title": "Software Engineer, Nimble Brain",
-    "location": "San Francisco, CA",
-    "url": "https://nimble.ai/careers?gh_jid=4472953009",
-    "pay": "",
-    "metro": "SF Bay",
+    "metro": "LA",
     "level_signal": "none",
     "years_required": 1,
-    "flags": [],
-    "company": "Nimble Robotics",
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
     "source": "Greenhouse",
-    "posted": "2026-10-29",
-    "snippet": "About Nimble Nimble is an AI robotics company building the autonomous supply chain to power fast, efficient and economical commerce. We\u2019re training robot AGI to power a proprietary generalist supply chain superhumanoid, the first robot in the world capable of performing thousands of tasks across the supply chain. We\u2019ve raised over $220M at over $1B valuation and formed a strategic alliance with FedEx to build a national network of autonomous warehouses capable of generating many billions in annual revenue. We are a hardcore and obsessed team of the world\u2019s best engineers and operators. If you "
+    "posted": "2026-12-14",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. PROPULSION TECHNICIAN (FALCON VALVES) The Propulsion Components team develops the most advanced spacecraft and launch vehicle hardware in the world. Our technicians serve as hardware build and test experts for the flow control devices that drive the critical capabilities of our Falcon rocket - from engine throttling t"
   },
   {
     "title": "Propulsion Test Technician",
@@ -3209,11 +3198,11 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER (RAPTOR COMBUSTION DEVICES MACHINING) As a Manufacturing Engineer for Raptor machining, you will have the opportunity to influence, scale, and solve challenging problems relating to the production of Raptor machined piece parts and processing. The ideal candidate will thrive in a fast-paced envi"
   },
   {
-    "title": "Mechanical Design Engineer (Raptor Engine Systems)",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8920445002?gh_jid=8920445002",
+    "title": "Manufacturing Engineer - Supplier Development (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8979484002?gh_jid=8979484002",
     "pay": "",
-    "metro": "LA",
+    "metro": "Seattle",
     "level_signal": "none",
     "years_required": 2,
     "flags": [
@@ -3221,8 +3210,8 @@
     ],
     "company": "SpaceX",
     "source": "Greenhouse",
-    "posted": "2026-10-27",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MECHANICAL DESIGN ENGINEER (RAPTOR ENGINE SYSTEMS) The Engine Systems Design team is responsible for the top-level design definition of Raptor and the mechanical and fluid interfaces that connect the engine to Starship. The team sits at the intersection of engine design, vehicle integration, manufacturing, test, and c"
+    "posted": "2026-12-11",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER, SUPPLIER DEVELOPMENT (STARLINK) This is a high-profile, cross functional position that plays an integral role in enabling development and production flow of satellites. You will work in close coordination with internal engineering and manufacturing departments as well as directly with suppliers"
   },
   {
     "title": "Electrical On-orbit Hardware Reliability Engineer, Satellites (Starlink) ",
@@ -4135,21 +4124,5 @@
     "source": "Greenhouse",
     "posted": "2026-11-02",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE ENGINEER (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, "
-  },
-  {
-    "title": "GNC Engineer, Collision Avoidance (Starlink)",
-    "location": "Redmond, WA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8923946002?gh_jid=8923946002",
-    "pay": "",
-    "metro": "Seattle",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-10-30",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. GNC ENGINEER, COLLISION AVOIDANCE (STARLINK) SpaceX is looking for engineers with a hybrid background in both GNC (guidance, navigation, and control) and software development to join the Starlink Collision Avoidance team. Starlink operates the world's largest satellite constellation \u2014 nearly half of the world's active"
   }
 ]

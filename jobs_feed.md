@@ -1,8 +1,8 @@
-# Job feed 2026-12-11 (269 candidates: 20 title / 30 body / 26 intern / 193 none)
+# Job feed 2026-12-14 (267 candidates: 18 title / 32 body / 27 intern / 190 none)
 
-Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting before using it.
+Generated 2026-12-14 17:38 ET from 63/63 boards. Leads only - read each posting before using it.
 
-## Explicit entry-level in title (20)
+## Explicit entry-level in title (18)
 
 - **Formlabs - Mechanical Engineer - Entry Level** | Boston (Somerville, MA) | posted 2026-12-09 | pay not listed
   https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705
@@ -34,20 +34,16 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
   https://boards.greenhouse.io/relativity/jobs/8936585002?gh_jid=8936585002
 - **Rocket Lab - Manufacturing Engineer I - Propulsion** | LA (Long Beach, CA) | posted 2026-11-09 | pay not listed | ITAR/US-person
   https://job-boards.greenhouse.io/rocketlab/jobs/8198332003
-- **Relativity Space - Manufacturing Engineer I, Machining** | LA (Long Beach, California, United States) | posted 2026-10-30 | pay not listed | 1+ yrs
-  https://boards.greenhouse.io/relativity/jobs/8924163002?gh_jid=8924163002
-- **Rocket Lab - Systems Engineer I** | LA (Long Beach, CA) | posted 2026-10-28 | pay not listed | ITAR/US-person
-  https://job-boards.greenhouse.io/rocketlab/jobs/8054797003
-- **Relativity Space - GNC Performance Engineer I** | LA (Long Beach, California, United States) | posted 2026-10-27 | pay not listed
-  https://boards.greenhouse.io/relativity/jobs/8920809002?gh_jid=8920809002
+- **Helion - Mechanical Engineer, Early Career** | Seattle (Everett, WA) | posted 2026-12-12 | $105K – $138K
+  https://jobs.ashbyhq.com/helion/58e10b48-8a10-4b02-8f06-530100714a61
 - **SpaceX - New Graduate Engineer, Mechanical - Satellites (Starlink)** | Seattle (Redmond, WA) | posted 2026-11-05 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002
 - **SpaceX - New Graduate Engineer, Electrical - Satellites (Starlink)** | Seattle (Redmond, WA) | posted 2026-11-05 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002
 
-## Entry-level signal in description only (30)
+## Entry-level signal in description only (32)
 
-- **Standard Bots - Electronics Manufacturing Engineer** | NYC (Glen Cove, NY) | posted 2026-12-10 | $110K – $145K • Offers Equity
+- **Standard Bots - Electronics Manufacturing Engineer** | NYC (Glen Cove, NY) | posted 2026-12-10 | $150K – $200K • Offers Equity
   https://jobs.ashbyhq.com/StandardBots/7ea413c0-82ad-48c2-a706-2fa8d6dba91a
 - **Skydio - Wireless Software Engineer** | SF Bay (San Mateo, California, United States) | posted 2026-12-09 | pay not listed
   https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03
@@ -69,6 +65,8 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
   https://jobs.ashbyhq.com/applied/3d6378f8-7aed-4f13-9882-7cd56f8b4524
 - **Skydio - Battery Test Technician** | SF Bay (San Mateo, California, United States) | posted 2026-11-17 | pay not listed
   https://jobs.ashbyhq.com/skydio/67dbe249-d622-4b02-83bf-0f71df461384
+- **SpaceX - Avionics Engineer (Manufacturing & Test)** | LA (Hawthorne, CA) | posted 2026-12-14 | pay not listed | 1+ yrs, ITAR/US-person
+  https://boards.greenhouse.io/spacex/jobs/8982307002?gh_jid=8982307002
 - **Varda Space - Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles** | LA (El Segundo, California, United States) | posted 2026-12-09 | pay not listed | ITAR/US-person
   https://job-boards.greenhouse.io/vardaspace/jobs/8230347003
 - **SpaceX - Avionics Test Specialist (Avionics Test Lab)** | LA (Hawthorne, CA) | posted 2026-12-07 | pay not listed | 1+ yrs, ITAR/US-person
@@ -89,6 +87,8 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
   https://job-boards.greenhouse.io/vardaspace/jobs/8206181003
 - **SpaceX - Manufacturing Engineer, Machining (Starship)** | LA (Hawthorne, CA) | posted 2026-11-12 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8939418002?gh_jid=8939418002
+- **SpaceX - Antenna Test Lab Specialist, Satellites (Starlink)** | Seattle (Redmond, WA) | posted 2026-12-14 | pay not listed | 2+ yrs, ITAR/US-person
+  https://boards.greenhouse.io/spacex/jobs/8977610002?gh_jid=8977610002
 - **SpaceX - Quality Systems Engineer** | Seattle (Woodinville, WA) | posted 2026-12-07 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002
 - **SpaceX - Software Engineer, Starlink Network** | Seattle (Redmond, WA) | posted 2026-11-25 | pay not listed | 2+ yrs, ITAR/US-person
@@ -108,18 +108,20 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
 - **SpaceX - Test Engineer - Electric Propulsion, Satellites (Starlink)** | Seattle (Redmond, WA) | posted 2026-11-04 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8929324002?gh_jid=8929324002
 
-## Internships & co-ops (desk work OK if on-track; check term and eligibility) (26)
+## Internships & co-ops (desk work OK if on-track; check term and eligibility) (27)
 
 - **Formlabs - Business Systems Engineer Intern (Summer 2027)** | Boston (Somerville, MA) | posted 2026-12-01 | pay not listed | term: Summer 2027
   https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896
+- **Figure - Systems Integration Engineer Intern** | SF Bay (San Jose, CA) | posted 2026-12-14 | pay not listed
+  https://job-boards.greenhouse.io/figureai/jobs/4736285006
+- **Skydio - Wireless Software Engineer Intern - Summer 2027** | SF Bay (San Mateo, California, United States) | posted 2026-12-14 | pay not listed | term: Summer 2027
+  https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639
 - **Planet - Intern, Space Operations - Collection Planning** | SF Bay (San Francisco, CA) | posted 2026-12-11 | pay not listed | term: Summer 2027, ITAR/US-person
   https://job-boards.greenhouse.io/planetlabs/jobs/8458225
 - **Skydio - Wireless Hardware Engineer Intern - Summer 2027** | SF Bay (San Mateo, California, United States) | posted 2026-12-11 | pay not listed | term: Summer 2027
   https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea
 - **Skydio - Systems Engineering Intern** | SF Bay (San Mateo, California, United States) | posted 2026-12-11 | pay not listed
   https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a
-- **Planet - Intern, Software Engineer - Enterprise AI** | SF Bay (San Francisco, CA) | posted 2026-12-10 | pay not listed | term: Summer 2027, ITAR/US-person
-  https://job-boards.greenhouse.io/planetlabs/jobs/8448489
 - **Waymo - 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation** | SF Bay (Mountain View, California, United States) | posted 2026-12-09 | pay not listed
   https://careers.withwaymo.com/jobs?gh_jid=8465430
 - **Skydio - Hardware Test and Reliability Intern - Summer 2027** | SF Bay (San Mateo, California, United States) | posted 2026-12-08 | pay not listed | term: Summer 2027
@@ -163,7 +165,7 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
 - **Varda Space - Site Reliability Internship - Summer 2027** | LA (El Segundo, California, United States) | posted 2026-11-06 | pay not listed | term: Summer 2027, ITAR/US-person
   https://job-boards.greenhouse.io/vardaspace/jobs/8198267003
 
-## No level signal (not senior, not 3+ yrs) - verify level (193)
+## No level signal (not senior, not 3+ yrs) - verify level (190)
 
 - **SpaceX - Field Engineer, Commercial** | NYC (New York City, NY) | posted 2026-11-30 | pay not listed | ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002
@@ -175,14 +177,18 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
   https://careers.formlabs.com/job/8447491/apply/?gh_jid=8447491
 - **Formlabs - Electrical Engineer** | Boston (Somerville, MA) | posted 2026-11-20 | pay not listed
   https://careers.formlabs.com/job/8403579/apply/?gh_jid=8403579
-- **Formlabs - 3D Digital Manufacturing Technician** | Boston (Billerica, MA) | posted 2026-11-17 | pay not listed
-  https://careers.formlabs.com/job/8395864/apply/?gh_jid=8395864
 - **Formlabs - People Analytics and Systems Analyst** | Boston (Somerville, MA) | posted 2026-11-12 | pay not listed
   https://careers.formlabs.com/job/8384126/apply/?gh_jid=8384126
 - **Pickle Robot - Manufacturing Test Engineer** | Boston (Charlestown, MA) | posted 2026-11-05 | $116,500-$121,214
   https://jobs.lever.co/picklerobot/ce714e73-4cce-42df-9f1d-137e3d52cf45
-- **Standard Bots - Mechanical Engineer (On-site)** | Boston (Boston, MA) | posted 2026-10-29 | $95K – $125K • Offers Equity | 0+ yrs
-  https://jobs.ashbyhq.com/StandardBots/35bc9140-1548-4780-bc69-8c90591ee070
+- **1X - Mechanical Engineer** | SF Bay (San Carlos, CA) | posted 2026-12-14 | $158,454 – $175,950 • Offers Equity
+  https://jobs.ashbyhq.com/1x/6da18018-3cce-4c5d-9892-d1c1b3b56374
+- **Applied Intuition - Software Engineer – Data Intelligence (Sunnyvale, CA)** | SF Bay (Sunnyvale) | posted 2026-12-14 | $152,797 – $195,100 | 2+ yrs
+  https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04
+- **1X - Test Engineer** | SF Bay (San Carlos, CA) | posted 2026-12-14 | $126K – $155K • Offers Equity
+  https://jobs.ashbyhq.com/1x/fe350cca-d648-4c64-a054-be804bcd1729
+- **Dyna Robotics - Forward Deployed Engineer, Robotics Software** | SF Bay (Redwood City, CA) | posted 2026-12-12 | pay not listed
+  https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2
 - **Zoox - Software Systems Engineer - Software Health and Complexity** | SF Bay (Foster City, CA) | posted 2026-12-10 | $175,004-$242,000 | 1+ yrs
   https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3
 - **Apptronik - Software Engineer, ML (MLOps)** | SF Bay (Sunnyvale, CA) | posted 2026-12-10 | pay not listed | 2+ yrs
@@ -241,18 +247,14 @@ Generated 2026-12-11 16:57 ET from 63/63 boards. Leads only - read each posting 
   https://boards.greenhouse.io/spacex/jobs/8961498002?gh_jid=8961498002
 - **SpaceX - Site Reliability Engineer, Observability (Starlink)** | SF Bay (Palo Alto, CA) | posted 2026-11-30 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002
-- **The Bot Company - Manufacturing Engineer, NPI** | SF Bay (San Francisco) | posted 2026-11-26 | $200K – $350K
-  https://jobs.ashbyhq.com/thebotcompany/0d77886e-8801-4b4d-a7d4-467f15208e65
-- **SpaceX - Software Engineer, Low Latency Computing (Starlink)** | SF Bay (Palo Alto, CA) | posted 2026-11-25 | pay not listed | 2+ yrs, ITAR/US-person
-  https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002
 
-_153 more in jobs_feed.json (level_signal = none)._
+_150 more in jobs_feed.json (level_signal = none)._
 
 ## Diagnostics
 
-Pipeline: fetched: 8319 | older than cutoff: 4868 | defense/HVAC: 405 | outside target metros: 1331 | senior title: 950 | PhD/MBA internship: 13 | off-track title: 420 | 3+ years required: 63 | kept: 243 | kept (internships): 26
+Pipeline: fetched: 8335 | older than cutoff: 5085 | defense/HVAC: 364 | outside target metros: 1247 | senior title: 906 | PhD/MBA internship: 11 | off-track title: 405 | 3+ years required: 50 | kept: 240 | kept (internships): 27
 
 Boards that failed (fix token or delete):
 - none
 
-Jobs per board: Locus Robotics (greenhouse): 9; Gecko Robotics (ashby): 21; Agility Robotics (greenhouse): 58; Skydio (ashby): 188; Zipline (greenhouse): 286; Dexterity (lever): 10; Figure (greenhouse): 112; Apptronik (greenhouse): 77; Path Robotics (greenhouse): 71; Formic (greenhouse): 73; Boxbot (lever): 5; ANYbotics (lever): 29; Carbon Robotics (ashby): 7; Pickle Robot (lever): 12; Machina Labs (ashby): 33; Bright Machines (lever): 11; Neuralink (greenhouse): 79; Standard Bots (ashby): 22; Icarus Robotics (greenhouse): 31; 1X (ashby): 130; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 43; The Bot Company (ashby): 8; Collaborative Robotics (ashby): 11; Dyna Robotics (ashby): 28; Diligent Robotics (greenhouse): 2; Mujin (lever): 88; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 31; Serve Robotics (ashby): 19; Bedrock Robotics (ashby): 63; Field AI (lever): 69; Persona AI (ashby): 9; Sanctuary AI (ashby): 5; Agtonomy (lever): 8; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 5; Formlabs (greenhouse): 280; Markforged (greenhouse): 3; Waymo (greenhouse): 333; Nuro (greenhouse): 90; Applied Intuition (ashby): 260; Zoox (lever): 259; Outrider (greenhouse): 16; Kodiak Robotics (greenhouse): 43; Stack AV (greenhouse): 12; May Mobility (greenhouse): 32; Aeva (lever): 47; SpaceX (greenhouse): 3470; Relativity Space (greenhouse): 402; Varda Space (greenhouse): 120; Impulse Space (ashby): 2; Inversion Space (greenhouse): 52; Astranis (greenhouse): 164; Rocket Lab (greenhouse): 558; Muon Space (greenhouse): 116; Planet (greenhouse): 122; Radiant (ashby): 127; Helion (ashby): 58; Pacific Fusion (greenhouse): 47
+Jobs per board: Locus Robotics (greenhouse): 9; Gecko Robotics (ashby): 21; Agility Robotics (greenhouse): 59; Skydio (ashby): 191; Zipline (greenhouse): 279; Dexterity (lever): 5; Figure (greenhouse): 113; Apptronik (greenhouse): 79; Path Robotics (greenhouse): 69; Formic (greenhouse): 73; Boxbot (lever): 5; ANYbotics (lever): 28; Carbon Robotics (ashby): 6; Pickle Robot (lever): 12; Machina Labs (ashby): 32; Bright Machines (lever): 11; Neuralink (greenhouse): 81; Standard Bots (ashby): 23; Icarus Robotics (greenhouse): 31; 1X (ashby): 137; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 42; The Bot Company (ashby): 8; Collaborative Robotics (ashby): 12; Dyna Robotics (ashby): 29; Diligent Robotics (greenhouse): 2; Mujin (lever): 88; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 31; Serve Robotics (ashby): 18; Bedrock Robotics (ashby): 65; Field AI (lever): 69; Persona AI (ashby): 9; Sanctuary AI (ashby): 5; Agtonomy (lever): 7; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 5; Formlabs (greenhouse): 281; Markforged (greenhouse): 3; Waymo (greenhouse): 331; Nuro (greenhouse): 92; Applied Intuition (ashby): 248; Zoox (lever): 261; Outrider (greenhouse): 16; Kodiak Robotics (greenhouse): 43; Stack AV (greenhouse): 12; May Mobility (greenhouse): 35; Aeva (lever): 47; SpaceX (greenhouse): 3498; Relativity Space (greenhouse): 391; Varda Space (greenhouse): 119; Impulse Space (ashby): 2; Inversion Space (greenhouse): 51; Astranis (greenhouse): 159; Rocket Lab (greenhouse): 571; Muon Space (greenhouse): 117; Planet (greenhouse): 119; Radiant (ashby): 125; Helion (ashby): 58; Pacific Fusion (greenhouse): 49
