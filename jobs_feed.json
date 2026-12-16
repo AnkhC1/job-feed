@@ -440,7 +440,7 @@
   {
     "title": "Mission Operations and Autonomy Engineer, Re-Entry Spacecraft",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8235760003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8235760003?gh_jid=8235760003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -550,7 +550,7 @@
   {
     "title": "Spacecraft Systems Integration & Test Engineer",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8208956003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8208956003?gh_jid=8208956003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -582,7 +582,7 @@
   {
     "title": "Spacecraft Systems Engineer, Flight Safety",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8206181003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8206181003?gh_jid=8206181003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -1313,7 +1313,7 @@
   {
     "title": "Site Reliability Internship - Summer 2027",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
     "pay": "",
     "metro": "LA",
     "level_signal": "intern",
@@ -2564,7 +2564,7 @@
   {
     "title": "Propulsion Test Technician",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8229059003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8229059003?gh_jid=8229059003",
     "pay": "",
     "metro": "LA",
     "level_signal": "none",
@@ -3404,6 +3404,20 @@
     "source": "Greenhouse",
     "posted": "2026-11-02",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER (RAPTOR COMBUSTION DEVICES MACHINING) As a Manufacturing Engineer for Raptor machining, you will have the opportunity to influence, scale, and solve challenging problems relating to the production of Raptor machined piece parts and processing. The ideal candidate will thrive in a fast-paced envi"
+  },
+  {
+    "title": "Full Stack Software Engineer - Robotics",
+    "location": "Chicago, IL || Bolingbrook, IL",
+    "url": "https://job-boards.greenhouse.io/formic/jobs/4736745006",
+    "pay": "",
+    "metro": "Chicago",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [],
+    "company": "Formic",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
   },
   {
     "title": "Hardware Test Engineer (Starlink)",

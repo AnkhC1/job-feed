@@ -1,6 +1,6 @@
-# Job feed 2026-12-15 (282 candidates: 19 title / 32 body / 35 intern / 196 none)
+# Job feed 2026-12-16 (283 candidates: 19 title / 32 body / 35 intern / 197 none)
 
-Generated 2026-12-15 20:11 ET from 63/63 boards. Leads only - read each posting before using it.
+Generated 2026-12-16 10:58 ET from 63/63 boards. Leads only - read each posting before using it.
 
 ## Explicit entry-level in title (19)
 
@@ -68,7 +68,7 @@ Generated 2026-12-15 20:11 ET from 63/63 boards. Leads only - read each posting 
 - **Skydio - Battery Test Technician** | SF Bay (San Mateo, California, United States) | posted 2026-11-17 | pay not listed
   https://jobs.ashbyhq.com/skydio/67dbe249-d622-4b02-83bf-0f71df461384
 - **Varda Space - Mission Operations and Autonomy Engineer, Re-Entry Spacecraft** | LA (El Segundo, California, United States) | posted 2026-12-15 | pay not listed | ITAR/US-person
-  https://job-boards.greenhouse.io/vardaspace/jobs/8235760003
+  https://job-boards.greenhouse.io/vardaspace/jobs/8235760003?gh_jid=8235760003
 - **SpaceX - Avionics Engineer (Manufacturing & Test)** | LA (Hawthorne, CA) | posted 2026-12-14 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8982307002?gh_jid=8982307002
 - **SpaceX - Avionics Test Specialist (Avionics Test Lab)** | LA (Hawthorne, CA) | posted 2026-12-07 | pay not listed | 1+ yrs, ITAR/US-person
@@ -82,11 +82,11 @@ Generated 2026-12-15 20:11 ET from 63/63 boards. Leads only - read each posting 
 - **SpaceX - Electrical Systems Engineer (Falcon & Dragon)** | LA (Hawthorne, CA) | posted 2026-11-21 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8957866002?gh_jid=8957866002
 - **Varda Space - Spacecraft Systems Integration & Test Engineer** | LA (El Segundo, California, United States) | posted 2026-11-18 | pay not listed | 1+ yrs, ITAR/US-person
-  https://job-boards.greenhouse.io/vardaspace/jobs/8208956003
+  https://job-boards.greenhouse.io/vardaspace/jobs/8208956003?gh_jid=8208956003
 - **SpaceX - Supplier Development Engineer, Manufacturing (Electronics)** | LA (Hawthorne, CA) | posted 2026-11-17 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8946484002?gh_jid=8946484002
 - **Varda Space - Spacecraft Systems Engineer, Flight Safety** | LA (El Segundo, California, United States) | posted 2026-11-16 | pay not listed | ITAR/US-person
-  https://job-boards.greenhouse.io/vardaspace/jobs/8206181003
+  https://job-boards.greenhouse.io/vardaspace/jobs/8206181003?gh_jid=8206181003
 - **SpaceX - Manufacturing Engineer, Machining (Starship)** | LA (Hawthorne, CA) | posted 2026-11-12 | pay not listed | 1+ yrs, ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8939418002?gh_jid=8939418002
 - **SpaceX - Antenna Test Lab Specialist, Satellites (Starlink)** | Seattle (Redmond, WA) | posted 2026-12-14 | pay not listed | 2+ yrs, ITAR/US-person
@@ -181,9 +181,9 @@ Generated 2026-12-15 20:11 ET from 63/63 boards. Leads only - read each posting 
 - **Rocket Lab - Flight Software Intern Summer 2027** | LA (Long Beach, CA) | posted 2026-12-11 | pay not listed | term: Summer 2027, returning-student req, ITAR/US-person
   https://job-boards.greenhouse.io/rocketlab/jobs/8232634003
 - **Varda Space - Site Reliability Internship - Summer 2027** | LA (El Segundo, California, United States) | posted 2026-11-06 | pay not listed | term: Summer 2027, ITAR/US-person
-  https://job-boards.greenhouse.io/vardaspace/jobs/8198267003
+  https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003
 
-## No level signal (not senior, not 3+ yrs) - verify level (196)
+## No level signal (not senior, not 3+ yrs) - verify level (197)
 
 - **Standard Bots - Manual QA Tester (Contract 3+ months)** | NYC (Glen Cove, NY) | posted 2026-12-15 | $25 – $30 per hour | 2+ yrs
   https://jobs.ashbyhq.com/StandardBots/f2863bb6-6938-4906-be71-31de9cf3fe2d
@@ -266,13 +266,13 @@ Generated 2026-12-15 20:11 ET from 63/63 boards. Leads only - read each posting 
 - **SpaceX - Field Engineer, Commercial** | SF Bay (San Francisco, CA) | posted 2026-11-30 | pay not listed | ITAR/US-person
   https://boards.greenhouse.io/spacex/jobs/8961498002?gh_jid=8961498002
 
-_156 more in jobs_feed.json (level_signal = none)._
+_157 more in jobs_feed.json (level_signal = none)._
 
 ## Diagnostics
 
-Pipeline: fetched: 8334 | older than cutoff: 5016 | defense/HVAC: 378 | outside target metros: 1273 | senior title: 913 | PhD/MBA internship: 11 | off-track title: 409 | 3+ years required: 52 | kept: 247 | kept (internships): 35
+Pipeline: fetched: 8235 | older than cutoff: 4981 | defense/HVAC: 379 | outside target metros: 1262 | senior title: 862 | PhD/MBA internship: 11 | off-track title: 404 | 3+ years required: 53 | kept: 248 | kept (internships): 35
 
 Boards that failed (fix token or delete):
 - none
 
-Jobs per board: Locus Robotics (greenhouse): 9; Gecko Robotics (ashby): 21; Agility Robotics (greenhouse): 59; Skydio (ashby): 192; Zipline (greenhouse): 278; Dexterity (lever): 6; Figure (greenhouse): 112; Apptronik (greenhouse): 78; Path Robotics (greenhouse): 72; Formic (greenhouse): 73; Boxbot (lever): 5; ANYbotics (lever): 28; Carbon Robotics (ashby): 6; Pickle Robot (lever): 13; Machina Labs (ashby): 32; Bright Machines (lever): 12; Neuralink (greenhouse): 80; Standard Bots (ashby): 19; Icarus Robotics (greenhouse): 31; 1X (ashby): 136; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 41; The Bot Company (ashby): 8; Collaborative Robotics (ashby): 21; Dyna Robotics (ashby): 29; Diligent Robotics (greenhouse): 2; Mujin (lever): 88; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 32; Serve Robotics (ashby): 18; Bedrock Robotics (ashby): 66; Field AI (lever): 69; Persona AI (ashby): 9; Sanctuary AI (ashby): 5; Agtonomy (lever): 7; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 5; Formlabs (greenhouse): 281; Markforged (greenhouse): 3; Waymo (greenhouse): 322; Nuro (greenhouse): 90; Applied Intuition (ashby): 247; Zoox (lever): 264; Outrider (greenhouse): 16; Kodiak Robotics (greenhouse): 44; Stack AV (greenhouse): 12; May Mobility (greenhouse): 36; Aeva (lever): 48; SpaceX (greenhouse): 3527; Relativity Space (greenhouse): 369; Varda Space (greenhouse): 117; Impulse Space (ashby): 2; Inversion Space (greenhouse): 51; Astranis (greenhouse): 161; Rocket Lab (greenhouse): 556; Muon Space (greenhouse): 119; Planet (greenhouse): 119; Radiant (ashby): 128; Helion (ashby): 59; Pacific Fusion (greenhouse): 48
+Jobs per board: Locus Robotics (greenhouse): 9; Gecko Robotics (ashby): 20; Agility Robotics (greenhouse): 59; Skydio (ashby): 191; Zipline (greenhouse): 277; Dexterity (lever): 6; Figure (greenhouse): 112; Apptronik (greenhouse): 79; Path Robotics (greenhouse): 73; Formic (greenhouse): 74; Boxbot (lever): 5; ANYbotics (lever): 26; Carbon Robotics (ashby): 6; Pickle Robot (lever): 13; Machina Labs (ashby): 32; Bright Machines (lever): 12; Neuralink (greenhouse): 80; Standard Bots (ashby): 19; Icarus Robotics (greenhouse): 31; 1X (ashby): 136; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 41; The Bot Company (ashby): 8; Collaborative Robotics (ashby): 21; Dyna Robotics (ashby): 27; Diligent Robotics (greenhouse): 2; Mujin (lever): 89; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 32; Serve Robotics (ashby): 18; Bedrock Robotics (ashby): 66; Field AI (lever): 69; Persona AI (ashby): 9; Sanctuary AI (ashby): 5; Agtonomy (lever): 8; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 6; Formlabs (greenhouse): 275; Markforged (greenhouse): 4; Waymo (greenhouse): 320; Nuro (greenhouse): 91; Applied Intuition (ashby): 248; Zoox (lever): 266; Outrider (greenhouse): 16; Kodiak Robotics (greenhouse): 43; Stack AV (greenhouse): 12; May Mobility (greenhouse): 34; Aeva (lever): 48; SpaceX (greenhouse): 3439; Relativity Space (greenhouse): 366; Varda Space (greenhouse): 117; Impulse Space (ashby): 2; Inversion Space (greenhouse): 51; Astranis (greenhouse): 161; Rocket Lab (greenhouse): 557; Muon Space (greenhouse): 118; Planet (greenhouse): 119; Radiant (ashby): 128; Helion (ashby): 59; Pacific Fusion (greenhouse): 47
