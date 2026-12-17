@@ -202,6 +202,22 @@
     "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
   },
   {
+    "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "title",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-12",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. NEW GRADUATE ENGINEER, AEROSPACE SOFTWARE (STARFALL) As a Software Engineer on the Starfall Engineering organization, you will design and implement software and firmware for the next generation of avionics systems at SpaceX. You will be responsible for ensuring your system behaves as expected and troubleshoot when nec"
+  },
+  {
     "title": "Vehicle Fluids Hardware Development Engineer I",
     "location": "Long Beach, California, United States",
     "url": "https://boards.greenhouse.io/relativity/jobs/8936585002?gh_jid=8936585002",
@@ -438,6 +454,22 @@
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
   },
   {
+    "title": "Systems Flight Safety Engineer, Re-Entry Vehicles",
+    "location": "El Segundo, California, United States",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8237405003?gh_jid=8237405003",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "body",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Varda Space",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
+  },
+  {
     "title": "Mission Operations and Autonomy Engineer, Re-Entry Spacecraft",
     "location": "El Segundo, California, United States",
     "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8235760003?gh_jid=8235760003",
@@ -578,22 +610,6 @@
     "source": "Greenhouse",
     "posted": "2026-11-17",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SUPPLIER DEVELOPMENT ENGINEER, MANUFACTURING (ELECTRONICS) SpaceX demands a new type of supply chain. We require our suppliers to provide premium quality with rapidly evolving designs at increasingly ambitious volumes. We are actively looking for candidates who possess comprehensive knowledge of manufacturing and qual"
-  },
-  {
-    "title": "Spacecraft Systems Engineer, Flight Safety",
-    "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8206181003?gh_jid=8206181003",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "body",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Varda Space",
-    "source": "Greenhouse",
-    "posted": "2026-11-16",
-    "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
     "title": "Manufacturing Engineer, Machining (Starship)",
@@ -788,7 +804,39 @@
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, includin"
   },
   {
-    "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+    "title": "Embedded Software Engineering Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Summer 2027"
+    ],
+    "company": "Figure",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence. Its robots are engineered to perform a variety of tasks in the home and commercial markets. Figure is headquartered in San Jose, CA. We are looking for an Embedded Software Engineering Intern to join our Platform team for Summer 2027. In summary, you will help build and improve the core software infrastructure that keeps our robot fleet running, with a focus on over-the-air (OTA) and firmware update systems that deliver softwa"
+  },
+  {
+    "title": "Test Automation Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736958006",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Summer 2027"
+    ],
+    "company": "Figure",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence. Its robots are engineered to perform a variety of tasks in the home and commercial markets. Figure is headquartered in San Jose, CA. We are seeking a Test Automation Intern for Summer 2027 to help implement and test key aspects of the humanoid's software and compute platform. Featured Project: Resource Usage and Performance Metrics One of your main projects will be building performance regression tracking for the robot's softw"
+  },
+  {
+    "title": "SWE Intern, Agentic Robotics - Rising Senior",
     "location": "Santa Clara",
     "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
     "pay": "",
@@ -820,7 +868,7 @@
     "snippet": "Are you excited about robotics, AI, and building real systems that operate in the physical world? Do you enjoy learning by doing and collaborating with engineers who turn ideas and research into real-world impact? Our growing robotics startup is looking for a Software Engineering Intern to join our Software team.\n\n\n\nIn this role, you will work closely with experienced engineers across our software organization, gaining hands-on exposure to building and improving the software that powers our robots. This role specifically is looking to hire in the Autonomy Team with a focus on localization. You"
   },
   {
-    "title": "SWE Intern, Autonomy",
+    "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
     "location": "Santa Clara",
     "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
     "pay": "",
@@ -836,7 +884,7 @@
     "snippet": "Are you excited about robotics, AI, and building real systems that operate in the physical world? Do you enjoy learning by doing and collaborating with engineers who turn ideas and research into real-world impact? Our growing robotics startup is looking for a Software Engineering Intern to join our Software team.\n\n\n\nIn this role, you will work closely with experienced engineers across our software organization, gaining hands-on exposure to building and improving the software that powers our robots. This role is specifically in the autonomy team to develop features around precision navigation a"
   },
   {
-    "title": "SWE Intern, Agentic Robotics - Graduate",
+    "title": "SWE Intern, Agentic Robotics - Graduate Level",
     "location": "Santa Clara",
     "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
     "pay": "",
@@ -868,7 +916,7 @@
     "snippet": "Are you a curious, hands-on problem solver who\u2019s passionate about understanding how complex systems work? Join Collaborative Robotics this summer as a Test Engineering Intern, where you'll explore the full mobile robot stack, from hardware and embedded systems to software and autonomy, while working alongside a cutting-edge team building the next generation of collaborative mobile robots.\n\n\n\nWe\u2019re offering a unique opportunity for engineering students to learn and contribute in a fast-paced startup environment \u2014 with a focus on hands-on robot testing, test automation, and cross-functional prob"
   },
   {
-    "title": "Mechanical Engineering Intern \u2013 Rising Freshmen, Sophomores & Juniors",
+    "title": "Mechanical Engineer Intern \u2013 Rising Freshmen, Sophomores & Juniors",
     "location": "Santa Clara",
     "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
     "pay": "",
@@ -1055,23 +1103,6 @@
     "source": "Greenhouse",
     "posted": "2026-12-09",
     "snippet": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver\u2014The World's Most Experienced Driver\u2122\u2014to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo\u2019s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously drivi"
-  },
-  {
-    "title": "Intern, Spacecraft Systems Engineering",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "intern",
-    "years_required": null,
-    "flags": [
-      "term: Summer 2027",
-      "ITAR/US-person"
-    ],
-    "company": "Planet",
-    "source": "Greenhouse",
-    "posted": "2026-12-08",
-    "snippet": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world\u2019s toughest obstacles. As we contro"
   },
   {
     "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
@@ -1291,6 +1322,22 @@
     "source": "Lever",
     "posted": "2026-11-02",
     "snippet": "About Our Internship Program\nZoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond the classroom, intellectual curiosity, and a genuine interest in Zoox's mission.\n\nJob Description\nManufacturing Operations builds Zoox vehicles at production scale. Interns work on the tools, processes and systems that move the vehicle from prototype to production, alongside engine"
+  },
+  {
+    "title": "Robotic Process Engineer, Intern",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/5538c0e1-1f88-4f6e-bb37-82e517ec3761",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-12-16",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
   },
   {
     "title": "Flight Software Intern Summer 2027",
@@ -2482,6 +2529,70 @@
     "snippet": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company\u2019s solutions to deliver physical intelligence. Applie"
   },
   {
+    "title": "Software Security Engineer, Access Control and Secrets (Starlink) ",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8989833002?gh_jid=8989833002",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE SECURITY ENGINEER, ACCESS CONTROL AND SECRETS (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and serves millions of users worldwide. We desi"
+  },
+  {
+    "title": "Welder/Fitter \u2013 Aerospace Manufacturing",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/bcb12f3b-bd7b-4c4a-a23e-7bc9fdc4567a",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-12-16",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
+  },
+  {
+    "title": "Manufacturing Engineer",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-12-16",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
+  },
+  {
+    "title": "Robotic Process Engineer - Aerospace & Defense",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/8bfa72a8-aa18-4245-a84b-8ec80ae4b238",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": 0,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-12-16",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
+  },
+  {
     "title": "Build Reliability Engineer (Starship Structures)",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8987492002?gh_jid=8987492002",
@@ -2578,7 +2689,7 @@
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
-    "title": "Electronics Reliability Engineer (Starship Avionics) ",
+    "title": "Electronics Engineer (Starship Avionics) ",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8980216002?gh_jid=8980216002",
     "pay": "",
@@ -3090,22 +3201,6 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. AVIONICS PRODUCTION SUPERVISOR (SENSORS) \u2013 1st SHIFT The Avionics Sensors Production Supervisor leads a team of technicians responsible for the assembly, test, and rework of flight-critical sensors and transducers. Manufacturing processes include precision electromechanical assembly, torque and adhesive operations, wi"
   },
   {
-    "title": "Operations Engineer (Space Planning)",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8945694002?gh_jid=8945694002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-16",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. OPERATIONS ENGINEER (SPACE PLANNING) The Corporate Operations Engineering team supports overall business operations through strategic planning, optimization of processes, and alignment of resources to tasks. In this role, you will own office and desk space across the Hawthorne campus, turning program headcount, growth"
-  },
-  {
     "title": "Propulsion Technician (Raptor Foundry)",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8942648002?gh_jid=8942648002",
@@ -3418,6 +3513,22 @@
     "source": "Greenhouse",
     "posted": "2026-12-16",
     "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
+  },
+  {
+    "title": "Software Security Engineer, Access Control and Secrets (Starlink) ",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-16",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE SECURITY ENGINEER, ACCESS CONTROL AND SECRETS (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and serves millions of users worldwide. We desi"
   },
   {
     "title": "Hardware Test Engineer (Starlink)",
