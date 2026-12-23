@@ -42,6 +42,20 @@
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work re"
   },
   {
+    "title": "Avionics Associate Engineer (Spring 2027)",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4680323006",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "title",
+    "years_required": null,
+    "flags": [],
+    "company": "Astranis",
+    "source": "Greenhouse",
+    "posted": "2026-12-22",
+    "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
+  },
+  {
     "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
     "location": "San Francisco, CA",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4737314006",
@@ -67,20 +81,6 @@
     "company": "Relativity Space",
     "source": "Greenhouse",
     "posted": "2026-12-18",
-    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
-  },
-  {
-    "title": "Manufacturing Test Engineer I, Vehicle Integration",
-    "location": "Long Beach, California, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8987558002?gh_jid=8987558002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "title",
-    "years_required": 1,
-    "flags": [],
-    "company": "Relativity Space",
-    "source": "Greenhouse",
-    "posted": "2026-12-15",
     "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
   },
   {
@@ -274,20 +274,6 @@
     "source": "Ashby",
     "posted": "2026-12-21",
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
-  },
-  {
-    "title": "Software Engineer",
-    "location": "San Francisco, California",
-    "url": "https://jobs.lever.co/brightmachines/4ac07ce0-2760-403b-b9d1-026d8242e467",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "body",
-    "years_required": 2,
-    "flags": [],
-    "company": "Bright Machines",
-    "source": "Lever",
-    "posted": "2026-12-14",
-    "snippet": "RETHINK MANUFACTURING\u00a0\u00a0\n\u00a0\nThe only way to ignite change is to build the best team. At Bright Machines, we\u2019re innovators and experts in our craft who have joined together to manufacture the AI and data center infrastructure at the edge. We believe unifying software, intelligent automation, and data is the answer to delivering quality and flexibility at scale. We deliver products to meet the demands of today while continuously investing in our Bright Factory model to take advantage of what comes next.\nWorking with us means you\u2019ll have the opportunity to make lasting, impactful changes for our co"
   },
   {
     "title": "Wireless Software Engineer",
@@ -548,20 +534,6 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER, SUPPLY CHAIN (FALCON & DRAGON) SpaceX demands a new type of supply chain. We require our suppliers to provide premium quality with rapidly evolving designs at increasingly ambitious volumes. We are actively looking for candidates who possess comprehensive knowledge of manufacturing and quality "
   },
   {
-    "title": "Avionics Production Supervisor, Electro Mechanical",
-    "location": "Long Beach, California, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8968660002?gh_jid=8968660002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "body",
-    "years_required": null,
-    "flags": [],
-    "company": "Relativity Space",
-    "source": "Greenhouse",
-    "posted": "2026-12-03",
-    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
-  },
-  {
     "title": "Electrical Systems Engineer (Falcon & Dragon)",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8957866002?gh_jid=8957866002",
@@ -784,6 +756,38 @@
     "source": "Greenhouse",
     "posted": "2026-12-01",
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, includin"
+  },
+  {
+    "title": "Avionics Intern (Spring 2027)",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4706026006",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Spring 2027"
+    ],
+    "company": "Astranis",
+    "source": "Greenhouse",
+    "posted": "2026-12-22",
+    "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
+  },
+  {
+    "title": "Robotics Integration Engineering Intern",
+    "location": "Santa Clara",
+    "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Summer 2027"
+    ],
+    "company": "Collaborative Robotics",
+    "source": "Ashby",
+    "posted": "2026-12-22",
+    "snippet": "Are you a curious, hands-on problem solver who\u2019s passionate about understanding how complex systems work and leaving your mark? We are looking for a Robotics Integration Intern to join our Robotics Systems and Integration Team.\n\n\n\nIn this role, you will work on systems integration and bring-up projects, learning and combining understanding of SW and HW (mechanical and/or electrical) systems. You will build skills alongside senior engineers: Learn directly through structured onboarding, technical reviews, and hands-on, cross-functional troubleshooting and implementing creative solutions to prob"
   },
   {
     "title": "Software Internships - General Application",
@@ -1028,7 +1032,7 @@
     "company": "Collaborative Robotics",
     "source": "Ashby",
     "posted": "2026-12-16",
-    "snippet": "Are you excited to bring your mechanical designs to life? Do you dream of ways to achieve\n\n\n\nAre you a curious, hands-on problem solver who\u2019s passionate about building and tinkering? Join Collaborative Robotics this summer as a Mechanical Engineer Intern, Design & Validation where you'll explore real-world applications in mechanical, electrical, and embedded systems while working alongside a cutting-edge team building the next generation of collaborative mobile robots.\n\n\n\nWe\u2019re offering a unique opportunity for rising college freshman, sophomores, and juniors to learn and contribute in a fast-"
+    "snippet": "Are you excited to bring your mechanical designs to life? \n\n\n\nAre you a curious, hands-on problem solver who\u2019s passionate about building and tinkering? Join Collaborative Robotics this summer as a Mechanical Engineer Intern, Design & Validation where you'll explore real-world applications in mechanical, electrical, and embedded systems while working alongside a cutting-edge team building the next generation of collaborative mobile robots.\n\n\n\nWe\u2019re offering a unique opportunity for rising college freshman, sophomores, and juniors to learn and contribute in a fast-paced startup environment \u2014 wit"
   },
   {
     "title": "Mechanical Engineer Intern \u2014 Rising Senior",
@@ -1472,6 +1476,36 @@
     "source": "Greenhouse",
     "posted": "2026-11-12",
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. Every hiring plan, promotion cycle, and pay decision at Formlabs runs on people data. Someone has to keep that data accurate, keep the systems behind it running, and turn it into answers people can use. That\u2019s this job. At Formlabs, we\u2019re building 3D printers that are changing the way things get made. Our"
+  },
+  {
+    "title": "Machine Learning Engineer, Recommendation Systems",
+    "location": "Palo Alto, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-22",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
+  },
+  {
+    "title": "Electrical Integration Engineer - Diagnostic and System Validation",
+    "location": "Foster City, CA",
+    "url": "https://jobs.lever.co/zoox/96b83ac2-8729-4b0b-af38-a865725a68b7",
+    "pay": "$137,000-$216,000",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": 1,
+    "flags": [],
+    "company": "Zoox",
+    "source": "Lever",
+    "posted": "2026-12-22",
+    "snippet": "Zoox is looking for an Electrical Integration Engineer - Diagnostic and System Validation to collaborate with a team to validate on-vehicle diagnostics, vehicle health monitoring, and 12V electrical systems for our current and future vehicles and vehicle fleets. You'll set the test approach for these systems, calibrate diagnostics so faults are detected reliably, direct vehicle-level validation and the test systems it depends on, and drive gaps to closure with design teams before release. You will work with vehicle systems, firmware, software, verification, and fleet operations teams as the go"
   },
   {
     "title": "Field Engineer",
@@ -2421,20 +2455,6 @@
     "snippet": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our "
   },
   {
-    "title": "Contract Student Worker- Software Engineer Mobile Developer Experience",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Zoox",
-    "source": "Lever",
-    "posted": "2026-11-13",
-    "snippet": " Role Overview Zoox is looking for a Software Engineering contract student worker to join our Mobile Apps Engineering team. In this role, you will help build and improve the CI/CD pipelines and tooling that our engineers use to build, test, and ship Zoox's iOS and Android rider apps. You will work closely with senior engineers to make our development and release process faster, more reliable, and more secure, so that every update reaches our riders with confidence. Responsibilities Help build and maintain CI/CD pipelines that compile, test, and package our iOS and Android applications. Automat"
-  },
-  {
     "title": "Contract Student Worker - Software Engineer (40hrs/wk)",
     "location": "Foster City, CA",
     "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
@@ -2535,6 +2555,22 @@
     "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
   },
   {
+    "title": "Manufacturing Engineer",
+    "location": "Chatsworth, CA",
+    "url": "https://jobs.ashbyhq.com/machina-labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "Machina Labs",
+    "source": "Ashby",
+    "posted": "2026-12-22",
+    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
+  },
+  {
     "title": "Integration Technician (Dragon)",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8994295002?gh_jid=8994295002",
@@ -2581,22 +2617,6 @@
     "source": "Greenhouse",
     "posted": "2026-12-16",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE SECURITY ENGINEER, ACCESS CONTROL AND SECRETS (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and serves millions of users worldwide. We desi"
-  },
-  {
-    "title": "Manufacturing Engineer",
-    "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Machina Labs",
-    "source": "Ashby",
-    "posted": "2026-12-16",
-    "snippet": "ABOUT MACHINA LABS: \n\n\n\n\nEngineering moves at software speed. Manufacturing doesn't. Yet. \n\nMachina Labs is changing that. We build intelligent, software-defined factories that produce complex metal structures directly from digital design. By integrating advanced metal forming, robotics, and automated production inside a flexible factory architecture, we enable customers to move from prototype to production in weeks, not years. \n\n\n\nBacked by Lockheed Martin, Toyota, and NVIDIA, we're building the manufacturing infrastructure that defense, aerospace, and advanced mobility programs will run on. "
   },
   {
     "title": "Robotic Process Engineer - Aerospace & Defense",
