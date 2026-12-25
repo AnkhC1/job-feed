@@ -232,22 +232,6 @@
     "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
   },
   {
-    "title": "Manufacturing Engineer I - Propulsion",
-    "location": "Long Beach, CA",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8198332003",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "title",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "Rocket Lab",
-    "source": "Greenhouse",
-    "posted": "2026-11-09",
-    "snippet": "ABOUT ROCKET LAB Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us. ENGINEERING Engineering is at the heart of Rocket Lab. Our engineering team has a proven track record of designing and developing world-class rockets and spacecraft that are changing the way we access and use space. You\u2019ll work alongside driven, talented engineers f"
-  },
-  {
     "title": "Electronics Manufacturing Engineer ",
     "location": "Glen Cove, NY",
     "url": "https://jobs.ashbyhq.com/StandardBots/7ea413c0-82ad-48c2-a706-2fa8d6dba91a",
@@ -422,9 +406,9 @@
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
   },
   {
-    "title": "Spacecraft Systems Flight Safety Engineer, Re-Entry Vehicles",
+    "title": "Space Systems Flight Safety Engineer, Re-Entry Vehicles",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8239291003?gh_jid=8239291003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8242981003?gh_jid=8242981003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -434,13 +418,13 @@
     ],
     "company": "Varda Space",
     "source": "Greenhouse",
-    "posted": "2026-12-18",
+    "posted": "2026-12-24",
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
-    "title": "Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles",
+    "title": "Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8242979003?gh_jid=8242979003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -450,7 +434,7 @@
     ],
     "company": "Varda Space",
     "source": "Greenhouse",
-    "posted": "2026-12-18",
+    "posted": "2026-12-24",
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
@@ -3353,22 +3337,6 @@
     "source": "Greenhouse",
     "posted": "2026-11-10",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SERVER HARDWARE SYSTEMS ENGINEER (STARLINK) Starlink delivers high-speed, low-latency internet to millions of people around the world, and the network depends on a global fleet of servers running in data centers and points of presence (PoPs). The Starlink Site Reliability Engineering (SRE) team is hiring a Server Hard"
-  },
-  {
-    "title": "Propulsion Analyst, Chamber and Nozzle (Raptor)",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8935834002?gh_jid=8935834002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "none",
-    "years_required": 1,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-09",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. PROPULSION ANALYST, CHAMBER AND NOZZLE (RAPTOR) Raptor Structural Analysts ensure that the world's most advanced rocket engine is capable of withstanding extreme pressures, temperatures, vibrations, accelerations, and aerodynamic loading from liftoff to landing. These engineers have a keen eye for detail and complex p"
   },
   {
     "title": "Full Stack Software Engineer - Robotics",
