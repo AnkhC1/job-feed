@@ -1132,7 +1132,7 @@
     "title": "Robotic Process Engineer, Intern",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/5538c0e1-1f88-4f6e-bb37-82e517ec3761",
-    "pay": "",
+    "pay": "$20 \u2013 $35 per hour",
     "metro": "LA",
     "level_signal": "intern",
     "years_required": null,
@@ -1305,6 +1305,36 @@
     "source": "Greenhouse",
     "posted": "2026-11-20",
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Mak"
+  },
+  {
+    "title": "Embedded Software Engineer, Wireless (Starlink) ",
+    "location": "Palo Alto, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-28",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. EMBEDDED SOFTWARE ENGINEER, WIRELESS (STARLINK) At SpaceX, we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users wo"
+  },
+  {
+    "title": "Cell and Battery Test Engineer",
+    "location": "San Carlos, CA",
+    "url": "https://jobs.ashbyhq.com/1x/84b2334e-7e8d-49bd-8816-df202a575460",
+    "pay": "$150K \u2013 $200K \u2022 Offers Equity",
+    "metro": "SF Bay",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [],
+    "company": "1X",
+    "source": "Ashby",
+    "posted": "2026-12-28",
+    "snippet": "Role Name: Cell and Battery Test Engineer\n\nDepartment: Test and Validation (Quality Engineering)\n\nLocation: San Carlos, CA\n\nAbout 1X\n\nWe're building humanoid robots that work in any space humans exist with the mission to create an abundance of labor. Simple, but it's not.\n\nTo do this right, we have to solve robotics, AI, software, hardware, manufacturing and operations at the same time, at scale, in a form factor that has to be safe. If you're inspired by this, you'll thrive here. We've been at this since 2014 and we're at the point where the hard problems are behind us and the hard work is in"
   },
   {
     "title": "Machine Learning Engineer, Recommendation Systems",
@@ -1694,13 +1724,13 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel"
   },
   {
-    "title": "Software Engineer, Consumer Subscriptions",
+    "title": "Software Engineer, Unified Billing",
     "location": "Palo Alto, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
     "pay": "",
     "metro": "SF Bay",
     "level_signal": "none",
-    "years_required": 2,
+    "years_required": 1,
     "flags": [
       "ITAR/US-person"
     ],
@@ -2196,7 +2226,7 @@
     "snippet": "ABOUT 1X\n\nWe\u2019re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it\u2019s not.\n\nTo do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you\u2019re inspired by this, you\u2019ll thrive here. We\u2019ve been at this since 2014 and we\u2019re at the point where the hard problems are behind us and the hard work is in front of us.\n\nNEO is our flagship - a home robot designed to move, learn, and operate in the real world alongside "
   },
   {
-    "title": "Software Engineer, Wireless Validation (Starlink Mobile) ",
+    "title": "Software Engineer, Test & Automation (Starlink Mobile) ",
     "location": "Palo Alto, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002",
     "pay": "",
@@ -2270,38 +2300,26 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. FULL STACK SOFTWARE ENGINEER (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. "
   },
   {
-    "title": "Software Engineer, Calibration",
-    "location": "San Francisco, CA",
-    "url": "https://jobs.ashbyhq.com/bedrock-robotics/f1def984-07a4-4139-8095-dde2b830c3ae",
+    "title": "Electrical Engineer (Facilities)",
+    "location": "Hawthorne, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998014002?gh_jid=8998014002",
     "pay": "",
-    "metro": "SF Bay",
+    "metro": "LA",
     "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Bedrock Robotics",
-    "source": "Ashby",
-    "posted": "2026-11-13",
-    "snippet": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our "
-  },
-  {
-    "title": "Contract Student Worker - Software Engineer (40hrs/wk)",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Zoox",
-    "source": "Lever",
-    "posted": "2026-11-13",
-    "snippet": " Role Overview This engineer will work with the HIL team to build and scale subsystem level latency testing across the software org. Responsibilities Develop test platforms for sub-system integration testing, with a focus on developing a scaleable, open loop, HIL environment. Contribute to development of our on-robot software infrastructure Contribute to the design and development of our integration testing framework Required Qualifications Bachelors in Computer Science or equivalent field Experience programming in Python or C++ in large code bases Experience designing software and tooling Bon"
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-28",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. ELECTRICAL ENGINEER (FACILITIES) As a member of the critical infrastructure team, you will design, build, and activate some of the world\u2019s most technically advanced manufacturing facilities. As an electrical engineer, you will design and build high-power electrical systems that directly contribute to new construction "
   },
   {
     "title": "Manufacturing Engineer",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
-    "pay": "",
+    "pay": "$80K \u2013 $115K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
     "years_required": 2,
@@ -2365,7 +2383,7 @@
     "title": "Robotic Process Engineer - Aerospace & Defense",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/8bfa72a8-aa18-4245-a84b-8ec80ae4b238",
-    "pay": "",
+    "pay": "$100K \u2013 $130K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
     "years_required": 0,
@@ -2605,7 +2623,7 @@
     "title": "Manufacturing Engineer \u2013 Machine Production",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/e145e7a8-b25c-4ac8-85e7-6c5c6fb75186",
-    "pay": "",
+    "pay": "$120K \u2013 $135K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
     "years_required": null,
@@ -2685,7 +2703,7 @@
     "title": "Test & Commissioning Technician",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/d90c06d2-1971-4bd0-b47f-686d52004ebb",
-    "pay": "",
+    "pay": "$30 \u2013 $35 per hour",
     "metro": "LA",
     "level_signal": "none",
     "years_required": null,
@@ -2701,7 +2719,7 @@
     "title": "Electromechanical Assembly Technician",
     "location": "Chatsworth, CA",
     "url": "https://jobs.ashbyhq.com/machina-labs/b43ddaff-c82c-4236-b284-35785766dcb7",
-    "pay": "",
+    "pay": "$27 \u2013 $38 per hour",
     "metro": "LA",
     "level_signal": "none",
     "years_required": null,
@@ -3002,36 +3020,6 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. PROPULSION TECHNICIAN (RAPTOR FOUNDRY) We are seeking a motivated, adaptable, and detail-oriented individual with a strong industrial background who thrives in fast-paced manufacturing environments. As a Foundry Technician, you will leverage your hands-on experience to master evolving processes, operate heavy industri"
   },
   {
-    "title": "Payload Integration Engineer",
-    "location": "El Segundo",
-    "url": "https://job-boards.greenhouse.io/icarus/jobs/5482294008",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [],
-    "company": "Icarus Robotics",
-    "source": "Greenhouse",
-    "posted": "2026-11-13",
-    "snippet": "Why the Stratosphere? From first principles, it is the obvious place to build. Low-Earth Orbit (LEO) satellites orbit at 400 kilometers, moving at 17,000 mph and offering only brief snapshots. An autonomous solar-powered bird at 20 kilometers, or 65,000 ft, flies steady above the clouds and weather. In other words, it\u2019s very close to Earth. And persistent by flying in circles. Effectively a Cell Tower in the Sky. The Stratosphere provides the physics of permanence. That persistence is priceless. That is Skylink. Start small. Build upward. The first product of Icarus is a small, affordable sola"
-  },
-  {
-    "title": "Sourcing Specialist, Mechanical (Starship)",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8943227002?gh_jid=8943227002",
-    "pay": "",
-    "metro": "LA",
-    "level_signal": "none",
-    "years_required": 1,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-13",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOURCING SPECIALIST, MECHANICAL (STARSHIP) The SpaceX Supply Chain department plays a pivotal role in advancing Starship's ambitious mission. Leveraging the company's groundbreaking technological and market-transforming successes, our team will help build and manage an agile, resilient supply chain that delivers a pow"
-  },
-  {
     "title": "Full Stack Software Engineer - Robotics",
     "location": "Chicago, IL || Bolingbrook, IL",
     "url": "https://job-boards.greenhouse.io/formic/jobs/4736745006",
@@ -3044,6 +3032,38 @@
     "source": "Greenhouse",
     "posted": "2026-12-16",
     "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
+  },
+  {
+    "title": "Embedded Software Engineer, Wireless (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-28",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. EMBEDDED SOFTWARE ENGINEER, WIRELESS (STARLINK) At SpaceX, we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users wo"
+  },
+  {
+    "title": "Integration & Test Specialist (Starlink Enterprise Products)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8968067002?gh_jid=8968067002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-28",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. INTEGRATION & TEST SPECIALIST (ENTERPRISE PRODUCTS) Starlink Transit is a rapidly deployable solution capable of delivering IP transit at 20 Gbps and beyond to the most remote places on Earth ( https://starlink.com/business/transit). As a specialist on the Starlink Enterprise team, you will own the development and exe"
   },
   {
     "title": "Process Engineer, MCM Manufacturing - Satellites (Starlink) ",
@@ -3844,21 +3864,5 @@
     "source": "Greenhouse",
     "posted": "2026-11-16",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SMT SPECIALIST - 2ND SHIFT We are looking for talented, creative, and driven specialists to drive manufacturing tools and processes. Join the Starlink printed circuit board assembly (PCBA) team and take ownership of Surface Mount Technology (SMT) processes that enable the high-volume production of electronics designed"
-  },
-  {
-    "title": "Integration Specialist (Starlink Aviation) - 2nd Shift",
-    "location": "Woodinville, WA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8937225002?gh_jid=8937225002",
-    "pay": "",
-    "metro": "Seattle",
-    "level_signal": "none",
-    "years_required": null,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-13",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. INTEGRATION SPECIALIST (STARLINK AVIATION) - 2ND SHIFT As a Starlink Integration Specialist, you will be responsible for executing on a wide variety of assignments, including: hardware assembly, testing, integration and reliability of Starlink Aviation products. You will work closely with Starlink Aviation design and "
   }
 ]
