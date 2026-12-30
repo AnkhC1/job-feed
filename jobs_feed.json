@@ -70,6 +70,20 @@
     "snippet": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military. With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization. Astranis"
   },
   {
+    "title": "Avionics Test Engineer I",
+    "location": "Long Beach, California, United States",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002",
+    "pay": "",
+    "metro": "LA",
+    "level_signal": "title",
+    "years_required": null,
+    "flags": [],
+    "company": "Relativity Space",
+    "source": "Greenhouse",
+    "posted": "2026-12-29",
+    "snippet": "At Relativity Space, we\u2019re building rockets to serve today\u2019s needs and tomorrow\u2019s breakthroughs. Our Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch capacity. But that\u2019s just the start. Achieving commercial success with Terran R will unlock new opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond the known. Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven\u2019t been "
+  },
+  {
     "title": "Avionics Test Automation Engineer I",
     "location": "Long Beach, California, United States",
     "url": "https://boards.greenhouse.io/relativity/jobs/8991945002?gh_jid=8991945002",
@@ -1131,7 +1145,7 @@
   {
     "title": "Robotic Process Engineer, Intern",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/5538c0e1-1f88-4f6e-bb37-82e517ec3761",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/5538c0e1-1f88-4f6e-bb37-82e517ec3761",
     "pay": "$20 \u2013 $35 per hour",
     "metro": "LA",
     "level_signal": "intern",
@@ -2284,22 +2298,6 @@
     "snippet": "ABOUT 1X\n\nWe\u2019re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it\u2019s not.\n\nTo do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you\u2019re inspired by this, you\u2019ll thrive here. We\u2019ve been at this since 2014 and we\u2019re at the point where the hard problems are behind us and the hard work is in front of us.\n\nNEO is our flagship - a home robot designed to move, learn, and operate in the real world alongside "
   },
   {
-    "title": "Full Stack Software Engineer (Starlink)",
-    "location": "Palo Alto, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002",
-    "pay": "",
-    "metro": "SF Bay",
-    "level_signal": "none",
-    "years_required": 1,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-14",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. FULL STACK SOFTWARE ENGINEER (STARLINK) At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. "
-  },
-  {
     "title": "Electrical Engineer (Facilities)",
     "location": "Hawthorne, CA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8998014002?gh_jid=8998014002",
@@ -2318,7 +2316,7 @@
   {
     "title": "Manufacturing Engineer",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/925f0a53-cd24-4ea1-8f38-da1b3860846d",
     "pay": "$80K \u2013 $115K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
@@ -2382,7 +2380,7 @@
   {
     "title": "Robotic Process Engineer - Aerospace & Defense",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/8bfa72a8-aa18-4245-a84b-8ec80ae4b238",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/8bfa72a8-aa18-4245-a84b-8ec80ae4b238",
     "pay": "$100K \u2013 $130K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
@@ -2622,7 +2620,7 @@
   {
     "title": "Manufacturing Engineer \u2013 Machine Production",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/e145e7a8-b25c-4ac8-85e7-6c5c6fb75186",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/e145e7a8-b25c-4ac8-85e7-6c5c6fb75186",
     "pay": "$120K \u2013 $135K \u2022 Offers Equity",
     "metro": "LA",
     "level_signal": "none",
@@ -2702,7 +2700,7 @@
   {
     "title": "Test & Commissioning Technician",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/d90c06d2-1971-4bd0-b47f-686d52004ebb",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/d90c06d2-1971-4bd0-b47f-686d52004ebb",
     "pay": "$30 \u2013 $35 per hour",
     "metro": "LA",
     "level_signal": "none",
@@ -2718,7 +2716,7 @@
   {
     "title": "Electromechanical Assembly Technician",
     "location": "Chatsworth, CA",
-    "url": "https://jobs.ashbyhq.com/machina-labs/b43ddaff-c82c-4236-b284-35785766dcb7",
+    "url": "https://jobs.ashbyhq.com/Machina-Labs/b43ddaff-c82c-4236-b284-35785766dcb7",
     "pay": "$27 \u2013 $38 per hour",
     "metro": "LA",
     "level_signal": "none",
@@ -3032,6 +3030,38 @@
     "source": "Greenhouse",
     "posted": "2026-12-16",
     "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
+  },
+  {
+    "title": "Manufacturing Engineer - Supplier Development (Starlink Aviation)",
+    "location": "Woodinville, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8987884002?gh_jid=8987884002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER, SUPPLIER DEVELOPMENT (STARLINK AVIATION) This is a high-profile, cross functional position that plays an integral role in enabling development and production flow of satellites. This is also a technical position that requires practical experience with the materials, processes and parts used in "
+  },
+  {
+    "title": "Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996102002?gh_jid=8996102002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 1,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-29",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING ENGINEER - SUPPLIER DEVELOPMENT, MATERIALS & PROCESS (STARLINK) This is a high-profile, cross functional position that plays an integral role in enabling development and production flow of Satellites. You will work in close coordination with internal engineering and manufacturing departments as well as d"
   },
   {
     "title": "Embedded Software Engineer, Wireless (Starlink)",
