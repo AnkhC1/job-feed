@@ -390,9 +390,9 @@
     "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
   },
   {
-    "title": "Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles",
+    "title": "Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8243572003?gh_jid=8243572003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8246909003?gh_jid=8246909003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -402,13 +402,13 @@
     ],
     "company": "Varda Space",
     "source": "Greenhouse",
-    "posted": "2026-12-26",
+    "posted": "2026-12-30",
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
-    "title": "Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles",
+    "title": "Spacecraft Systems Engineer, Flight Safety for Re-Entry Vehicles",
     "location": "El Segundo, California, United States",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8246905003?gh_jid=8246905003",
     "pay": "",
     "metro": "LA",
     "level_signal": "body",
@@ -418,7 +418,7 @@
     ],
     "company": "Varda Space",
     "source": "Greenhouse",
-    "posted": "2026-12-26",
+    "posted": "2026-12-30",
     "snippet": "About Varda Low Earth orbit is open for business. Varda is accelerating the development of commercial space infrastructure, from in-orbit pharmaceutical processing to reliable and economical reentry capsules. Varda\u2019s W-Series vehicles are built, designed, and operated by Varda in-house, including the pharmaceutical processing payloads, the capsules, the C-PICA heat shields, and the satellite buses. From life-saving pharmaceuticals to more powerful fiber optics, there is a world of products used on Earth today that can only be manufactured in space. Varda is accelerating innovation in the orbit"
   },
   {
@@ -548,6 +548,22 @@
     "source": "Greenhouse",
     "posted": "2026-11-17",
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SUPPLIER DEVELOPMENT ENGINEER, MANUFACTURING (ELECTRONICS) SpaceX demands a new type of supply chain. We require our suppliers to provide premium quality with rapidly evolving designs at increasingly ambitious volumes. We are actively looking for candidates who possess comprehensive knowledge of manufacturing and qual"
+  },
+  {
+    "title": "Manufacturing Specialist, Components Test",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003951002?gh_jid=9003951002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "body",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING SPECIALIST, COMPONENTS TEST At SpaceX, we are leveraging our experience in building rockets and spacecraft to deploy Starlink, the world's most advanced broadband internet system. Starlink is the world's largest satellite constellation, providing fast, reliable internet to millions of users worldwide. We"
   },
   {
     "title": "Integration & Test Specialist (Bus & Payload Sub-Assemblies) - 1st Shift",
@@ -708,6 +724,55 @@
     "source": "Greenhouse",
     "posted": "2026-12-01",
     "snippet": "The best way to understand how something came together is to take it apart. That\u2019s exactly what former Formlabs engineer Shane Wighton did to our newest printer, the Form Studio 1. Check out his video here to see just how much thought and care our engineers put into every one of our products. Do you want to change how the world creates? At Formlabs, we\u2019re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, includin"
+  },
+  {
+    "title": "2027 Summer Intern, Embedded Software Engineer",
+    "location": "Mountain View, California (HQ)",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Spring 2028"
+    ],
+    "company": "Nuro",
+    "source": "Greenhouse",
+    "posted": "2026-12-30",
+    "snippet": "Who We Are Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that\u2019s why we\u2019re building a universal autonomy platform: self-driving for all roads and all rides. Founded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver\u2122, our universal autonomy platform enables the global mobility ecosystem to deploy autonom"
+  },
+  {
+    "title": "Embedded Software Engineer Intern - Fall 2027",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Fall 2027/Summer 2027"
+    ],
+    "company": "Skydio",
+    "source": "Ashby",
+    "posted": "2026-12-30",
+    "snippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national"
+  },
+  {
+    "title": "Product Management Intern-Information Systems (Summer 2027)",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+    "pay": "",
+    "metro": "SF Bay",
+    "level_signal": "intern",
+    "years_required": null,
+    "flags": [
+      "term: Summer 2027",
+      "ITAR/US-person"
+    ],
+    "company": "Muon Space",
+    "source": "Greenhouse",
+    "posted": "2026-12-30",
+    "snippet": "About the role Muon is seeking a Product Analyst/Manager Intern to join our Information Systems team and help shape the internal software and tools that keep a fast-growing space company running. Information Systems builds and operates the tools that production, engineering, planning, hiring, and finance teams rely on every day so that our engineers and technicians can stay focused on building satellites. In this role, you will bridge the gap between production workflows (including Assembly, Integration, and Test \u2014 AIT) and our internal software and tools. With direct mentorship from the team,"
   },
   {
     "title": "Avionics Intern (Spring 2027)",
@@ -2253,7 +2318,7 @@
     "company": "SpaceX",
     "source": "Greenhouse",
     "posted": "2026-11-16",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE ENGINEER, WIRELESS VALIDATION (STARLINK MOBILE) The Starlink Mobile network will expand Starlink\u2019s vision by providing ubiquitous connectivity and seamless access to text, voice, and data direct to devices across the globe. We are partnering with mobile network operators globally to provide direct-to-cell ser"
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE ENGINEER, TEST & AUTOMATION (STARLINK MOBILE) The Starlink Mobile network will expand Starlink\u2019s vision by providing ubiquitous connectivity and seamless access to text, voice, and data direct to devices across the globe. We are partnering with mobile network operators globally to provide direct-to-cell servi"
   },
   {
     "title": "Manufacturing Process Engineer \u2014 Hands",
@@ -3032,6 +3097,38 @@
     "snippet": "Who we are: Formic is on a mission to reshape American manufacturing by making automation accessible to every factory. As labor constraints rise, costs increase, and global competition intensifies, automation is no longer optional for manufacturers that want to stay competitive. We deliver automation through a Robotics-as-a-Service model that combines industrial robotics, proprietary software, and full-service support into a single, integrated solution. By removing the traditional barriers of cost, complexity, and risk, we enable manufacturers to deploy automation quickly and realize measurabl"
   },
   {
+    "title": "Hardware Reliability Engineer (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004098002?gh_jid=9004098002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": null,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. HARDWARE RELIABILITY ENGINEER (STARLINK) Starlink believes in providing fast, reliable internet to serve populations with little or no connectivity. We design, build, launch, and operate the world's largest constellation of satellites, enabling us to operate a global internet network unbounded by traditional ground in"
+  },
+  {
+    "title": "Software Engineer, Hardware Test & Automation (Starlink)",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-12-30",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOFTWARE ENGINEER, HARDWARE TEST & AUTOMATION (STARLINK) As a Software Engineer on the Starlink Team, you will design software and build systems that test flight components and entire satellites for maximum performance and reliability in extreme environments, with mission success being imperative. Your focus will be o"
+  },
+  {
     "title": "Manufacturing Engineer - Supplier Development (Starlink Aviation)",
     "location": "Woodinville, WA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8987884002?gh_jid=8987884002",
@@ -3768,6 +3865,22 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. INTEGRATION & TEST ENGINEER (STARLINK PROPULSION) As an Integration & Test engineer for Starlink propulsion you will have the opportunity to develop, implement, and optimize production processes for key sub-assemblies and components of the propulsion system comprised of the Argon Hall Thruster, propellant feed systems"
   },
   {
+    "title": "SMT Specialist (Electronics Manufacturing Automation) - 2nd Shift",
+    "location": "Redmond, WA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8943112002?gh_jid=8943112002",
+    "pay": "",
+    "metro": "Seattle",
+    "level_signal": "none",
+    "years_required": 2,
+    "flags": [
+      "ITAR/US-person"
+    ],
+    "company": "SpaceX",
+    "source": "Greenhouse",
+    "posted": "2026-11-18",
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SMT SPECIALIST (ELECTRONICS MANUFACTURING AUTOMATION) - 2ND SHIFT Build the electronics that go to space. The Starlink printed circuit board assembly (PCBA) team is looking for sharp, technically curious problem solvers to own the automated equipment and processes behind high-volume, space-grade electronics. As an SMT"
+  },
+  {
     "title": "Battery Test Engineer, Satellites (Starlink)",
     "location": "Redmond, WA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8943765002?gh_jid=8943765002",
@@ -3848,23 +3961,7 @@
     "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. MANUFACTURING SPECIALIST, SOLAR (STARLINK) SpaceX is developing a low latency, broadband internet system to meet the needs of consumers across the globe. Enabled by a constellation of low Earth orbit satellites, Starlink will provide fast, reliable internet to populations with little or no connectivity, including thos"
   },
   {
-    "title": "Sourcing Specialist, Electro Mechanical Commodities (Starlink Aviation)",
-    "location": "Woodinville, WA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8936797002?gh_jid=8936797002",
-    "pay": "",
-    "metro": "Seattle",
-    "level_signal": "none",
-    "years_required": 2,
-    "flags": [
-      "ITAR/US-person"
-    ],
-    "company": "SpaceX",
-    "source": "Greenhouse",
-    "posted": "2026-11-16",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOURCING SPECIALIST, ELECTRO MECHANICAL COMMODITIES (STARLINK AVIATION) One of the most ambitious missions that SpaceX has undertaken to date, the Starlink constellation is our solution to providing reliable internet to the entire world. The Starlink Supply Chain Department is looking for a Sourcing Specialist to supp"
-  },
-  {
-    "title": "Sourcing Specialist, Electro Mechanical Commodities (Starlink Aviation)",
+    "title": "Sourcing Specialist, Electro Mechanical Commodities (Starlink)",
     "location": "Redmond, WA",
     "url": "https://boards.greenhouse.io/spacex/jobs/8936780002?gh_jid=8936780002",
     "pay": "",
@@ -3877,7 +3974,7 @@
     "company": "SpaceX",
     "source": "Greenhouse",
     "posted": "2026-11-16",
-    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOURCING SPECIALIST, ELECTRO MECHANICAL COMMODITIES (STARLINK AVIATION) One of the most ambitious missions that SpaceX has undertaken to date, the Starlink constellation is our solution to providing reliable internet to the entire world. The Starlink Supply Chain Department is looking for a Sourcing Specialist to supp"
+    "snippet": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SOURCING SPECIALIST, ELECTRO MECHANICAL COMMODITIES (STARLINK) One of the most ambitious missions that SpaceX has undertaken to date, the Starlink constellation is our solution to providing reliable internet to the entire world. The Starlink Supply Chain Department is looking for a Sourcing Specialist to support the R"
   },
   {
     "title": "Manufacturing Specialist - 2nd Shift",
