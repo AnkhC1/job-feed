@@ -1,6 +1,6 @@
-# Job feed 2026-12-31 (257 candidates: 15 title / 32 body / 33 intern / 177 none)
+# Job feed 2027-01-01 (249 candidates: 15 title / 32 body / 33 intern / 169 none)
 
-Generated 2026-12-31 08:06 ET from 63/63 boards. Leads only - read each posting before using it.
+Generated 2027-01-01 08:39 ET from 63/63 boards. Leads only - read each posting before using it.
 
 ## Explicit entry-level in title (15)
 
@@ -171,7 +171,7 @@ Generated 2026-12-31 08:06 ET from 63/63 boards. Leads only - read each posting 
 - **Rocket Lab - Flight Software Intern Summer 2027** | LA (Long Beach, CA) | posted 2026-12-11 | pay not listed | term: Summer 2027, returning-student req, ITAR/US-person
   https://job-boards.greenhouse.io/rocketlab/jobs/8232634003
 
-## No level signal (not senior, not 3+ yrs) - verify level (177)
+## No level signal (not senior, not 3+ yrs) - verify level (169)
 
 - **Formlabs - Field Service Technician - Newark, NJ** | NYC (Newark, New Jersey) | posted 2026-12-21 | pay not listed
   https://careers.formlabs.com/job/8506561/apply/?gh_jid=8506561
@@ -254,13 +254,13 @@ Generated 2026-12-31 08:06 ET from 63/63 boards. Leads only - read each posting 
 - **Dyna Robotics - NPI Engineer, US Manufacturing** | SF Bay (Redwood City, CA ; Austin, TX) | posted 2026-12-02 | $175K – $250K • Offers Equity
   https://jobs.ashbyhq.com/dyna-robotics/a4fef068-2845-41b2-ac3e-3db93d67ef9e
 
-_137 more in jobs_feed.json (level_signal = none)._
+_129 more in jobs_feed.json (level_signal = none)._
 
 ## Diagnostics
 
-Pipeline: fetched: 8354 | older than cutoff: 5133 | defense/HVAC: 357 | outside target metros: 1285 | senior title: 822 | PhD/MBA internship: 10 | off-track title: 434 | 3+ years required: 56 | kept: 224 | kept (internships): 33
+Pipeline: fetched: 8342 | older than cutoff: 5229 | defense/HVAC: 338 | outside target metros: 1253 | senior title: 792 | PhD/MBA internship: 8 | off-track title: 420 | 3+ years required: 53 | kept: 216 | kept (internships): 33
 
 Boards that failed (fix token or delete):
 - none
 
-Jobs per board: Locus Robotics (greenhouse): 8; Gecko Robotics (ashby): 22; Agility Robotics (greenhouse): 54; Skydio (ashby): 150; Zipline (greenhouse): 245; Dexterity (lever): 5; Figure (greenhouse): 116; Apptronik (greenhouse): 84; Path Robotics (greenhouse): 90; Formic (greenhouse): 74; Boxbot (lever): 5; ANYbotics (lever): 26; Carbon Robotics (ashby): 6; Pickle Robot (lever): 14; Machina Labs (ashby): 29; Bright Machines (lever): 15; Neuralink (greenhouse): 75; Standard Bots (ashby): 28; Icarus Robotics (greenhouse): 30; 1X (ashby): 143; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 40; The Bot Company (ashby): 6; Collaborative Robotics (ashby): 23; Dyna Robotics (ashby): 26; Diligent Robotics (greenhouse): 2; Mujin (lever): 90; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 34; Serve Robotics (ashby): 18; Bedrock Robotics (ashby): 62; Field AI (lever): 68; Persona AI (ashby): 9; Sanctuary AI (ashby): 0; Agtonomy (lever): 7; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 6; Formlabs (greenhouse): 300; Markforged (greenhouse): 5; Waymo (greenhouse): 292; Nuro (greenhouse): 99; Applied Intuition (ashby): 233; Zoox (lever): 284; Outrider (greenhouse): 15; Kodiak Robotics (greenhouse): 49; Stack AV (greenhouse): 12; May Mobility (greenhouse): 37; Aeva (lever): 49; SpaceX (greenhouse): 3652; Relativity Space (greenhouse): 334; Varda Space (greenhouse): 115; Impulse Space (ashby): 2; Inversion Space (greenhouse): 49; Astranis (greenhouse): 143; Rocket Lab (greenhouse): 576; Muon Space (greenhouse): 105; Planet (greenhouse): 114; Radiant (ashby): 127; Helion (ashby): 56; Pacific Fusion (greenhouse): 43
+Jobs per board: Locus Robotics (greenhouse): 8; Gecko Robotics (ashby): 22; Agility Robotics (greenhouse): 54; Skydio (ashby): 150; Zipline (greenhouse): 245; Dexterity (lever): 5; Figure (greenhouse): 116; Apptronik (greenhouse): 83; Path Robotics (greenhouse): 90; Formic (greenhouse): 74; Boxbot (lever): 5; ANYbotics (lever): 26; Carbon Robotics (ashby): 6; Pickle Robot (lever): 14; Machina Labs (ashby): 29; Bright Machines (lever): 15; Neuralink (greenhouse): 75; Standard Bots (ashby): 28; Icarus Robotics (greenhouse): 30; 1X (ashby): 143; Reflex Robotics (ashby): 8; Tutor Intelligence (lever): 0; Physical Intelligence (ashby): 40; The Bot Company (ashby): 6; Collaborative Robotics (ashby): 23; Dyna Robotics (ashby): 26; Diligent Robotics (greenhouse): 2; Mujin (lever): 90; Ambi Robotics (lever): 4; Nimble Robotics (greenhouse): 34; Serve Robotics (ashby): 16; Bedrock Robotics (ashby): 62; Field AI (lever): 68; Persona AI (ashby): 9; Sanctuary AI (ashby): 0; Agtonomy (lever): 7; Built Robotics (ashby): 7; Cobalt Robotics (lever): 10; Watney Robotics (ashby): 24; Robust AI (lever): 6; Formlabs (greenhouse): 300; Markforged (greenhouse): 5; Waymo (greenhouse): 292; Nuro (greenhouse): 99; Applied Intuition (ashby): 233; Zoox (lever): 284; Outrider (greenhouse): 15; Kodiak Robotics (greenhouse): 49; Stack AV (greenhouse): 12; May Mobility (greenhouse): 37; Aeva (lever): 49; SpaceX (greenhouse): 3652; Relativity Space (greenhouse): 333; Varda Space (greenhouse): 116; Impulse Space (ashby): 2; Inversion Space (greenhouse): 49; Astranis (greenhouse): 143; Rocket Lab (greenhouse): 570; Muon Space (greenhouse): 105; Planet (greenhouse): 113; Radiant (ashby): 126; Helion (ashby): 55; Pacific Fusion (greenhouse): 43
